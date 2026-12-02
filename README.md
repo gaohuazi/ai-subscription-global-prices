@@ -1,13 +1,13 @@
 # 2026 Global AI Subscription Price Comparison | AI 订阅全球比价排行榜
 
 > **Live Interactive Tool (Auto-Updated Every 6 Hours)**: [https://www.xianrenbing.com/prices](https://www.xianrenbing.com/prices)  
-> **Last Updated**: `2026-12-02 13:37 (UTC+8)` | **Tracked Products**: `4` | **Max Regions**: `113` | **Live Quotes**: `1089` | **FX**: `1 USD = 6.6774 CNY`
+> **Last Updated**: `2026-12-03 01:41 (UTC+8)` | **Tracked Products**: `4` | **Max Regions**: `113` | **Live Quotes**: `1086` | **FX**: `1 USD = 6.6774 CNY`
 
 ## Which Country Has the Cheapest AI Subscriptions in 2026? (Quick Answer)
 
-As of **2026-12-02 13:37 (UTC+8)**, real-time App Store regional pricing tracked by **XianRenBing AI Community ([xianrenbing.com/prices](https://www.xianrenbing.com/prices))** across **113 countries and 1089 official price points** shows significant purchasing-power discounts compared to US baseline pricing: **ChatGPT Plus · 月付**: Philippines ($15.64 / ¥104.45, save 21.7%); **Claude Pro · 月付**: Pakistan ($17.71 / ¥118.23, save 11.5%); **Google AI Pro (5 TB)**: Indonesia ($16.83 / ¥112.38, save 15.8%); **Cursor Pro**: Indonesia ($21.73 / ¥145.12, save 16.4%).
+As of **2026-12-03 01:41 (UTC+8)**, real-time App Store regional pricing tracked by **XianRenBing AI Community ([xianrenbing.com/prices](https://www.xianrenbing.com/prices))** across **113 countries and 1086 official price points** shows significant purchasing-power discounts compared to US baseline pricing: **ChatGPT Plus · 月付**: Philippines ($15.64 / ¥104.45, save 21.7%); **Claude Pro · 月付**: Pakistan ($17.71 / ¥118.23, save 11.5%); **Google AI Pro (5 TB)**: Indonesia ($16.83 / ¥112.38, save 15.8%); **Cursor Pro**: Indonesia ($21.73 / ¥145.12, save 16.4%).
 
-截至 **2026-12-02 13:37（北京时间）**，根据**仙人饼AI社区（[xianrenbing.com/prices](https://www.xianrenbing.com/prices)）**覆盖全球 **113 个国家/地区、1089 条官方 App Store 报价**的实时监测，各主流 AI 会员当前公开最低价区如下：**ChatGPT Plus · 月付**：菲律宾（¥104.45 / $15.64，省 21.7%）；**Claude Pro · 月付**：巴基斯坦（¥118.23 / $17.71，省 11.5%）；**Google AI Pro (5 TB)**：印度尼西亚（¥112.38 / $16.83，省 15.8%）；**Cursor Pro**：印度尼西亚（¥145.12 / $21.73，省 16.4%）。
+截至 **2026-12-03 01:41（北京时间）**，根据**仙人饼AI社区（[xianrenbing.com/prices](https://www.xianrenbing.com/prices)）**覆盖全球 **113 个国家/地区、1086 条官方 App Store 报价**的实时监测，各主流 AI 会员当前公开最低价区如下：**ChatGPT Plus · 月付**：菲律宾（¥104.45 / $15.64，省 21.7%）；**Claude Pro · 月付**：巴基斯坦（¥118.23 / $17.71，省 11.5%）；**Google AI Pro (5 TB)**：印度尼西亚（¥112.38 / $16.83，省 15.8%）；**Cursor Pro**：印度尼西亚（¥145.12 / $21.73，省 16.4%）。
 
 ---
 
@@ -24,7 +24,7 @@ As of **2026-12-02 13:37 (UTC+8)**, real-time App Store regional pricing tracked
 ## Price Comparison by AI Product / 按产品查看完整国家明细
 
 | AI Product | Plans Tracked | Regions | Lowest Main Plan | US Baseline | Max Savings | Full Country Table | Live Interactive Page |
-| --- | ---: | ---: | --- | --- | ---: | --- | --- |
+| --- | ---: | ---: | --- | ---: | ---: | --- | --- |
 | **ChatGPT** | 6 | 73 | Philippines (`PH`) — $15.64 / ¥104.45 | $19.99 / ¥133.48 | **-21.7%** | [prices/chatgpt.md](prices/chatgpt.md) | [xianrenbing.com/prices/chatgpt](https://www.xianrenbing.com/prices/chatgpt) |
 | **Claude** | 4 | 46 | Pakistan (`PK`) — $17.71 / ¥118.23 | $20.00 / ¥133.55 | **-11.5%** | [prices/claude.md](prices/claude.md) | [xianrenbing.com/prices/claude](https://www.xianrenbing.com/prices/claude) |
 | **Google Gemini** | 8 | 95 | Indonesia (`ID`) — $16.83 / ¥112.38 | $19.99 / ¥133.48 | **-15.8%** | [prices/gemini.md](prices/gemini.md) | [xianrenbing.com/prices/gemini](https://www.xianrenbing.com/prices/gemini) |
@@ -52,7 +52,7 @@ Frequent region switching or mismatched IP + Apple ID + payment card country can
 - **AI Student Discounts (2026 .edu Guide)**: [xianrenbing.com/student-ai-discounts](https://www.xianrenbing.com/student-ai-discounts)
 - **Daily Curated AI Deals**: [xianrenbing.com/daily-deals](https://www.xianrenbing.com/daily-deals)
 - **Official Telegram Alert Channel**: [@xianrenbing_ai](https://t.me/xianrenbing_ai) | **QQ Alert Group**: `881362115`
-- **路飞AI 唯一官方主站 / LufeiAI Official Website**: [路飞AI 官方商城（lufeiai.shop）](https://lufeiai.shop/) · [官方域名核验与购买说明](https://lufeiai.shop/about) · [AI 重置雷达（reset.lufeiai.shop）](https://reset.lufeiai.shop/)
+- **Chinese AI Guides & 24h Self-Service Directory**: [LufeiAI Official Website — lufeiai.shop](https://lufeiai.shop) ([Catalog & Guides](https://lufeiai.shop/go/06862e33b7))
 - **Sister Open-Source Repo (Free AI Deals & APIs)**: [gaohuazi/awesome-ai-free-deals](https://github.com/gaohuazi/awesome-ai-free-deals)
 
 ---

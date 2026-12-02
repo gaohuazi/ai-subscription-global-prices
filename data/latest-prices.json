@@ -2,13 +2,13 @@
   "source": "https://www.xianrenbing.com/prices",
   "maintained_by": "XianRenBing AI Community (https://www.xianrenbing.com)",
   "official_partner": "https://lufeiai.shop",
-  "updated_at": "2026-12-02T05:37:34.423123+00:00",
-  "updated_cst": "2026-12-02 13:37",
+  "updated_at": "2026-12-02T17:41:23.942698+00:00",
+  "updated_cst": "2026-12-03 01:41",
   "fx_usd_cny": 6.6774,
   "total_tools": 4,
   "total_plans": 21,
   "total_regions": 113,
-  "total_quotes": 1089,
+  "total_quotes": 1086,
   "top_savings": [
     {
       "tool_slug": "chatgpt",
@@ -1016,7 +1016,7 @@
               "monthly_cny": 177.08,
               "monthly_usd": 26.52,
               "source": "https://apps.apple.com/hu/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 32.7
             },
             {
@@ -1924,7 +1924,7 @@
               "monthly_cny": 147.72,
               "monthly_usd": 22.12,
               "source": "https://apps.apple.com/hu/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 32.7
             },
             {
@@ -2793,7 +2793,7 @@
               "monthly_cny": 58.9,
               "monthly_usd": 8.82,
               "source": "https://apps.apple.com/hu/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 10.3
             },
             {
@@ -3805,7 +3805,7 @@
               "monthly_cny": 797.56,
               "monthly_usd": 119.44,
               "source": "https://apps.apple.com/hu/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 19.4
             },
             {
@@ -4843,7 +4843,7 @@
               "monthly_cny": 1772.59,
               "monthly_usd": 265.46,
               "source": "https://apps.apple.com/hu/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 32.7
             },
             {
@@ -5647,7 +5647,7 @@
               "monthly_cny": 3939.34,
               "monthly_usd": 589.95,
               "source": "https://apps.apple.com/hu/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 18.0
             },
             {
@@ -6384,7 +6384,7 @@
               "monthly_cny": 169.42,
               "monthly_usd": 25.37,
               "source": "https://apps.apple.com/no/app/claude-by-anthropic/id6473753684",
-              "stale": true,
+              "stale": false,
               "diff_pct": 26.9
             },
             {
@@ -7084,7 +7084,7 @@
               "monthly_cny": 169.53,
               "monthly_usd": 25.39,
               "source": "https://apps.apple.com/no/app/claude-by-anthropic/id6473753684",
-              "stale": true,
+              "stale": false,
               "diff_pct": 41.7
             }
           ]
@@ -7602,7 +7602,7 @@
               "monthly_cny": 1013.78,
               "monthly_usd": 151.82,
               "source": "https://apps.apple.com/no/app/claude-by-anthropic/id6473753684",
-              "stale": true,
+              "stale": false,
               "diff_pct": 21.5
             },
             {
@@ -8237,7 +8237,7 @@
               "monthly_cny": 2034.36,
               "monthly_usd": 304.67,
               "source": "https://apps.apple.com/no/app/claude-by-anthropic/id6473753684",
-              "stale": true,
+              "stale": false,
               "diff_pct": 21.9
             },
             {
@@ -8350,7 +8350,7 @@
           "period": "unknown",
           "period_label": "月付/单期",
           "label": "Google AI Pro (5 TB)",
-          "region_count": 73,
+          "region_count": 74,
           "cheaper_count": 9,
           "us_cny": 133.48,
           "us_usd": 19.99,
@@ -8428,7 +8428,7 @@
               "monthly_cny": 116.24,
               "monthly_usd": 17.41,
               "source": "https://apps.apple.com/br/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": -12.9
             },
             {
@@ -8675,7 +8675,7 @@
               "monthly_cny": 133.48,
               "monthly_usd": 19.99,
               "source": "https://apps.apple.com/kg/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": 0.0
             },
             {
@@ -8727,7 +8727,7 @@
               "monthly_cny": 133.48,
               "monthly_usd": 19.99,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -8963,6 +8963,19 @@
               "source": "https://apps.apple.com/th/app/google-gemini/id6477489729",
               "stale": false,
               "diff_pct": 10.7
+            },
+            {
+              "region": "SG",
+              "region_name": "新加坡",
+              "amount": 28.9,
+              "currency": "SGD",
+              "cny": 149.37,
+              "usd": 22.37,
+              "monthly_cny": 149.37,
+              "monthly_usd": 22.37,
+              "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
+              "stale": false,
+              "diff_pct": 11.9
             },
             {
               "region": "CO",
@@ -9323,7 +9336,7 @@
           "period": "monthly",
           "period_label": "月付",
           "label": "Google AI Pro (5 TB) · 月付",
-          "region_count": 22,
+          "region_count": 21,
           "cheaper_count": 0,
           "us_cny": null,
           "us_usd": null,
@@ -9570,19 +9583,6 @@
               "monthly_cny": 145.91,
               "monthly_usd": 21.85,
               "source": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-              "stale": false,
-              "diff_pct": null
-            },
-            {
-              "region": "SG",
-              "region_name": "新加坡",
-              "amount": 28.9,
-              "currency": "SGD",
-              "cny": 149.37,
-              "usd": 22.37,
-              "monthly_cny": 149.37,
-              "monthly_usd": 22.37,
-              "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
               "stale": false,
               "diff_pct": null
             },
@@ -9932,7 +9932,7 @@
               "monthly_cny": 33.32,
               "monthly_usd": 4.99,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -10437,7 +10437,7 @@
               "monthly_cny": 27.82,
               "monthly_usd": 4.17,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -10708,7 +10708,7 @@
               "monthly_cny": 29.98,
               "monthly_usd": 4.49,
               "source": "https://apps.apple.com/br/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": -10.0
             },
             {
@@ -10851,7 +10851,7 @@
               "monthly_cny": 33.32,
               "monthly_usd": 4.99,
               "source": "https://apps.apple.com/kg/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": 0.0
             },
             {
@@ -11408,7 +11408,7 @@
           "period": "unknown",
           "period_label": "月付/单期",
           "label": "Google AI Plus (2 TB)",
-          "region_count": 40,
+          "region_count": 38,
           "cheaper_count": 0,
           "us_cny": null,
           "us_usd": null,
@@ -11473,7 +11473,7 @@
               "monthly_cny": 59.97,
               "monthly_usd": 8.98,
               "source": "https://apps.apple.com/br/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": null
             },
             {
@@ -11594,19 +11594,6 @@
               "diff_pct": null
             },
             {
-              "region": "KG",
-              "region_name": "吉尔吉斯斯坦",
-              "amount": 9.99,
-              "currency": "USD",
-              "cny": 66.71,
-              "usd": 9.99,
-              "monthly_cny": 66.71,
-              "monthly_usd": 9.99,
-              "source": "https://apps.apple.com/kg/app/google-gemini/id6477489729",
-              "stale": true,
-              "diff_pct": null
-            },
-            {
               "region": "MD",
               "region_name": "摩尔多瓦",
               "amount": 9.99,
@@ -11629,7 +11616,7 @@
               "monthly_cny": 66.71,
               "monthly_usd": 9.99,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -11707,19 +11694,6 @@
               "monthly_cny": 69.08,
               "monthly_usd": 10.35,
               "source": "https://apps.apple.com/pe/app/google-gemini/id6477489729",
-              "stale": false,
-              "diff_pct": null
-            },
-            {
-              "region": "MY",
-              "region_name": "马来西亚",
-              "amount": 42.9,
-              "currency": "MYR",
-              "cny": 69.32,
-              "usd": 10.38,
-              "monthly_cny": 69.32,
-              "monthly_usd": 10.38,
-              "source": "https://apps.apple.com/my/app/google-gemini/id6477489729",
               "stale": false,
               "diff_pct": null
             },
@@ -11802,6 +11776,19 @@
               "diff_pct": null
             },
             {
+              "region": "IT",
+              "region_name": "意大利",
+              "amount": 9.99,
+              "currency": "EUR",
+              "cny": 72.56,
+              "usd": 10.87,
+              "monthly_cny": 72.56,
+              "monthly_usd": 10.87,
+              "source": "https://apps.apple.com/it/app/google-gemini/id6477489729",
+              "stale": false,
+              "diff_pct": null
+            },
+            {
               "region": "RS",
               "region_name": "塞尔维亚",
               "amount": 9.99,
@@ -11824,19 +11811,6 @@
               "monthly_cny": 72.56,
               "monthly_usd": 10.87,
               "source": "https://apps.apple.com/si/app/google-gemini/id6477489729",
-              "stale": false,
-              "diff_pct": null
-            },
-            {
-              "region": "NG",
-              "region_name": "尼日利亚",
-              "amount": 15000.0,
-              "currency": "NGN",
-              "cny": 73.29,
-              "usd": 10.98,
-              "monthly_cny": 73.29,
-              "monthly_usd": 10.98,
-              "source": "https://apps.apple.com/ng/app/google-gemini/id6477489729",
               "stale": false,
               "diff_pct": null
             },
@@ -12173,7 +12147,7 @@
               "monthly_cny": 1335.4,
               "monthly_usd": 199.99,
               "source": "https://apps.apple.com/kg/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": 0.0
             },
             {
@@ -12639,7 +12613,7 @@
           "period": "annual",
           "period_label": "年付",
           "label": "Google AI Pro (5 TB) · 年付",
-          "region_count": 22,
+          "region_count": 21,
           "cheaper_count": 0,
           "us_cny": null,
           "us_usd": null,
@@ -12903,19 +12877,6 @@
               "diff_pct": null
             },
             {
-              "region": "SG",
-              "region_name": "新加坡",
-              "amount": 289.98,
-              "currency": "SGD",
-              "cny": 1498.8,
-              "usd": 224.46,
-              "monthly_cny": 124.9,
-              "monthly_usd": 18.71,
-              "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
-              "stale": false,
-              "diff_pct": null
-            },
-            {
               "region": "BB",
               "region_name": "BB",
               "amount": 229.99,
@@ -13063,7 +13024,7 @@
               "usd": 25.99,
               "monthly_cny": 173.54,
               "monthly_usd": 25.99,
-              "source": "https://apps.apple.com/us/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/us/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 0.0
             },
@@ -13089,7 +13050,7 @@
               "usd": 26.08,
               "monthly_cny": 174.16,
               "monthly_usd": 26.08,
-              "source": "https://apps.apple.com/tz/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tz/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 0.4
             },
@@ -13115,7 +13076,7 @@
               "usd": 26.66,
               "monthly_cny": 178.05,
               "monthly_usd": 26.66,
-              "source": "https://apps.apple.com/sa/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/sa/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 2.6
             },
@@ -13141,7 +13102,7 @@
               "usd": 27.05,
               "monthly_cny": 180.61,
               "monthly_usd": 27.05,
-              "source": "https://apps.apple.com/tw/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tw/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 4.1
             },
@@ -13193,7 +13154,7 @@
               "usd": 27.47,
               "monthly_cny": 183.43,
               "monthly_usd": 27.47,
-              "source": "https://apps.apple.com/qa/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/qa/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 5.7
             },
@@ -13206,7 +13167,7 @@
               "usd": 27.66,
               "monthly_cny": 184.72,
               "monthly_usd": 27.66,
-              "source": "https://apps.apple.com/ru/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ru/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 6.4
             },
@@ -13232,7 +13193,7 @@
               "usd": 28.73,
               "monthly_cny": 191.85,
               "monthly_usd": 28.73,
-              "source": "https://apps.apple.com/za/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/za/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 10.6
             },
@@ -13284,7 +13245,7 @@
               "usd": 29.38,
               "monthly_cny": 196.15,
               "monthly_usd": 29.38,
-              "source": "https://apps.apple.com/pl/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/pl/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.0
             },
@@ -13297,7 +13258,7 @@
               "usd": 29.47,
               "monthly_cny": 196.79,
               "monthly_usd": 29.47,
-              "source": "https://apps.apple.com/th/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/th/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.4
             },
@@ -13310,7 +13271,7 @@
               "usd": 29.51,
               "monthly_cny": 197.02,
               "monthly_usd": 29.51,
-              "source": "https://apps.apple.com/tr/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tr/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.5
             },
@@ -13323,7 +13284,7 @@
               "usd": 29.99,
               "monthly_cny": 200.25,
               "monthly_usd": 29.99,
-              "source": "https://apps.apple.com/bs/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/bs/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 15.4
             },
@@ -13349,7 +13310,7 @@
               "usd": 29.99,
               "monthly_cny": 200.25,
               "monthly_usd": 29.99,
-              "source": "https://apps.apple.com/ua/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ua/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 15.4
             },
@@ -13375,7 +13336,7 @@
               "usd": 30.6,
               "monthly_cny": 204.3,
               "monthly_usd": 30.6,
-              "source": "https://apps.apple.com/ro/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ro/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 17.7
             },
@@ -13401,7 +13362,7 @@
               "usd": 30.76,
               "monthly_cny": 205.43,
               "monthly_usd": 30.76,
-              "source": "https://apps.apple.com/vn/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/vn/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 18.4
             },
@@ -13414,7 +13375,7 @@
               "usd": 30.95,
               "monthly_cny": 206.64,
               "monthly_usd": 30.95,
-              "source": "https://apps.apple.com/sg/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/sg/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 19.1
             },
@@ -13518,7 +13479,7 @@
               "usd": 33.89,
               "monthly_cny": 226.31,
               "monthly_usd": 33.89,
-              "source": "https://apps.apple.com/se/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/se/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 30.4
             },
@@ -13672,7 +13633,7 @@
               "usd": 75.68,
               "monthly_cny": 505.31,
               "monthly_usd": 75.68,
-              "source": "https://apps.apple.com/tw/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tw/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": -3.0
             },
@@ -13711,7 +13672,7 @@
               "usd": 77.39,
               "monthly_cny": 516.76,
               "monthly_usd": 77.39,
-              "source": "https://apps.apple.com/sg/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/sg/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": -0.8
             },
@@ -13724,7 +13685,7 @@
               "usd": 77.99,
               "monthly_cny": 520.77,
               "monthly_usd": 77.99,
-              "source": "https://apps.apple.com/us/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/us/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 0.0
             },
@@ -13750,7 +13711,7 @@
               "usd": 78.68,
               "monthly_cny": 525.38,
               "monthly_usd": 78.68,
-              "source": "https://apps.apple.com/tr/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tr/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 0.9
             },
@@ -13802,7 +13763,7 @@
               "usd": 81.59,
               "monthly_cny": 544.83,
               "monthly_usd": 81.59,
-              "source": "https://apps.apple.com/ro/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ro/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 4.6
             },
@@ -13828,7 +13789,7 @@
               "usd": 82.41,
               "monthly_cny": 550.31,
               "monthly_usd": 82.41,
-              "source": "https://apps.apple.com/qa/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/qa/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 5.7
             },
@@ -13854,7 +13815,7 @@
               "usd": 84.44,
               "monthly_cny": 563.83,
               "monthly_usd": 84.44,
-              "source": "https://apps.apple.com/ru/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ru/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 8.3
             },
@@ -13893,7 +13854,7 @@
               "usd": 85.68,
               "monthly_cny": 572.15,
               "monthly_usd": 85.68,
-              "source": "https://apps.apple.com/pl/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/pl/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 9.9
             },
@@ -13906,7 +13867,7 @@
               "usd": 85.78,
               "monthly_cny": 572.82,
               "monthly_usd": 85.78,
-              "source": "https://apps.apple.com/tz/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tz/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 10.0
             },
@@ -13919,7 +13880,7 @@
               "usd": 86.2,
               "monthly_cny": 575.56,
               "monthly_usd": 86.2,
-              "source": "https://apps.apple.com/za/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/za/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 10.5
             },
@@ -13932,7 +13893,7 @@
               "usd": 88.21,
               "monthly_cny": 589.01,
               "monthly_usd": 88.21,
-              "source": "https://apps.apple.com/th/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/th/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.1
             },
@@ -13945,7 +13906,7 @@
               "usd": 88.52,
               "monthly_cny": 591.09,
               "monthly_usd": 88.52,
-              "source": "https://apps.apple.com/vn/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/vn/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.5
             },
@@ -13984,7 +13945,7 @@
               "usd": 89.99,
               "monthly_cny": 600.9,
               "monthly_usd": 89.99,
-              "source": "https://apps.apple.com/bs/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/bs/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 15.4
             },
@@ -14023,7 +13984,7 @@
               "usd": 93.33,
               "monthly_cny": 623.2,
               "monthly_usd": 93.33,
-              "source": "https://apps.apple.com/sa/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/sa/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 19.7
             },
@@ -14049,7 +14010,7 @@
               "usd": 97.01,
               "monthly_cny": 647.79,
               "monthly_usd": 97.01,
-              "source": "https://apps.apple.com/se/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/se/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 24.4
             },
@@ -14101,7 +14062,7 @@
               "usd": 99.99,
               "monthly_cny": 667.67,
               "monthly_usd": 99.99,
-              "source": "https://apps.apple.com/ua/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ua/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 28.2
             },
@@ -14320,7 +14281,7 @@
               "usd": 259.99,
               "monthly_cny": 1736.05,
               "monthly_usd": 259.99,
-              "source": "https://apps.apple.com/us/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/us/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 0.0
             },
@@ -14346,7 +14307,7 @@
               "usd": 261.16,
               "monthly_cny": 1743.87,
               "monthly_usd": 261.16,
-              "source": "https://apps.apple.com/tz/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tz/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 0.5
             },
@@ -14372,7 +14333,7 @@
               "usd": 266.66,
               "monthly_cny": 1780.61,
               "monthly_usd": 266.66,
-              "source": "https://apps.apple.com/sa/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/sa/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 2.6
             },
@@ -14437,7 +14398,7 @@
               "usd": 273.22,
               "monthly_cny": 1824.39,
               "monthly_usd": 273.22,
-              "source": "https://apps.apple.com/tw/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tw/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 5.1
             },
@@ -14450,7 +14411,7 @@
               "usd": 274.72,
               "monthly_cny": 1834.42,
               "monthly_usd": 274.72,
-              "source": "https://apps.apple.com/qa/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/qa/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 5.7
             },
@@ -14463,7 +14424,7 @@
               "usd": 277.72,
               "monthly_cny": 1854.43,
               "monthly_usd": 277.72,
-              "source": "https://apps.apple.com/ru/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ru/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 6.8
             },
@@ -14476,7 +14437,7 @@
               "usd": 287.32,
               "monthly_cny": 1918.55,
               "monthly_usd": 287.32,
-              "source": "https://apps.apple.com/za/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/za/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 10.5
             },
@@ -14528,7 +14489,7 @@
               "usd": 293.78,
               "monthly_cny": 1961.69,
               "monthly_usd": 293.78,
-              "source": "https://apps.apple.com/pl/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/pl/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.0
             },
@@ -14541,7 +14502,7 @@
               "usd": 294.72,
               "monthly_cny": 1967.95,
               "monthly_usd": 294.72,
-              "source": "https://apps.apple.com/th/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/th/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.4
             },
@@ -14554,7 +14515,7 @@
               "usd": 295.05,
               "monthly_cny": 1970.19,
               "monthly_usd": 295.05,
-              "source": "https://apps.apple.com/tr/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/tr/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 13.5
             },
@@ -14567,7 +14528,7 @@
               "usd": 299.99,
               "monthly_cny": 2003.14,
               "monthly_usd": 299.99,
-              "source": "https://apps.apple.com/bs/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/bs/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 15.4
             },
@@ -14593,7 +14554,7 @@
               "usd": 299.99,
               "monthly_cny": 2003.14,
               "monthly_usd": 299.99,
-              "source": "https://apps.apple.com/ua/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ua/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 15.4
             },
@@ -14619,7 +14580,7 @@
               "usd": 305.98,
               "monthly_cny": 2043.15,
               "monthly_usd": 305.98,
-              "source": "https://apps.apple.com/ro/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/ro/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 17.7
             },
@@ -14645,7 +14606,7 @@
               "usd": 308.0,
               "monthly_cny": 2056.6,
               "monthly_usd": 308.0,
-              "source": "https://apps.apple.com/vn/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/vn/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 18.5
             },
@@ -14658,7 +14619,7 @@
               "usd": 309.61,
               "monthly_cny": 2067.35,
               "monthly_usd": 309.61,
-              "source": "https://apps.apple.com/sg/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/sg/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 19.1
             },
@@ -14762,7 +14723,7 @@
               "usd": 339.4,
               "monthly_cny": 2266.3,
               "monthly_usd": 339.4,
-              "source": "https://apps.apple.com/se/app/cursor/id6767085653",
+              "source": "https://apps.apple.com/se/app/grok-build/id6767085653",
               "stale": false,
               "diff_pct": 30.5
             },

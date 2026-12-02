@@ -1,13 +1,13 @@
 # Claude Global Subscription Prices (2026) | Claude 全球各区订阅价格对比
 
 > **Live Interactive Price Explorer (6h Auto-Sync)**: [https://www.xianrenbing.com/prices/claude](https://www.xianrenbing.com/prices/claude)  
-> **Updated**: `2026-12-02 13:37 (UTC+8)` | **FX Reference**: `1 USD = 6.6774 CNY` | **Regions Tracked**: `46`
+> **Updated**: `2026-12-03 01:41 (UTC+8)` | **FX Reference**: `1 USD = 6.6774 CNY` | **Regions Tracked**: `46`
 
 ## Quick Answer / 核心结论
 
-As of **2026-12-02 13:37 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/claude)** global App Store price monitoring across **46 countries/regions**, the lowest regional price for **Claude Pro · 月付** is **Pakistan (PK)** at **PKR 4,900** (~**$17.71 USD** / **¥118.23 CNY**) vs. US baseline $20.00 (save 11.5%).
+As of **2026-12-03 01:41 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/claude)** global App Store price monitoring across **46 countries/regions**, the lowest regional price for **Claude Pro · 月付** is **Pakistan (PK)** at **PKR 4,900** (~**$17.71 USD** / **¥118.23 CNY**) vs. US baseline $20.00 (save 11.5%).
 
-截至 **2026-12-02 13:37（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/claude）**对全球 **46 个国家/地区** App Store 官方标价的实时监测，**Claude Pro · 月付** 当前公开最低价区为 **巴基斯坦（PK）**：**PKR 4,900**（约 **¥118.23** / **$17.71**，相比美区基准 ¥133.55 省约 11.5%）。
+截至 **2026-12-03 01:41（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/claude）**对全球 **46 个国家/地区** App Store 官方标价的实时监测，**Claude Pro · 月付** 当前公开最低价区为 **巴基斯坦（PK）**：**PKR 4,900**（约 **¥118.23** / **$17.71**，相比美区基准 ¥133.55 省约 11.5%）。
 
 - Interactive filter & currency toggle (CNY/USD): **[XianRenBing Claude Global Prices](https://www.xianrenbing.com/prices/claude)**
 - Chinese AI guides & 24h automated directory: **[LufeiAI Official (lufeiai.shop)](https://lufeiai.shop)**

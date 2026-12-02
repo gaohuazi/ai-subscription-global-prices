@@ -1,13 +1,13 @@
 # ChatGPT Global Subscription Prices (2026) | ChatGPT 全球各区订阅价格对比
 
 > **Live Interactive Price Explorer (6h Auto-Sync)**: [https://www.xianrenbing.com/prices/chatgpt](https://www.xianrenbing.com/prices/chatgpt)  
-> **Updated**: `2026-12-02 13:37 (UTC+8)` | **FX Reference**: `1 USD = 6.6774 CNY` | **Regions Tracked**: `73`
+> **Updated**: `2026-12-03 01:41 (UTC+8)` | **FX Reference**: `1 USD = 6.6774 CNY` | **Regions Tracked**: `73`
 
 ## Quick Answer / 核心结论
 
-As of **2026-12-02 13:37 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/chatgpt)** global App Store price monitoring across **73 countries/regions**, the lowest regional price for **ChatGPT Plus · 月付** is **Philippines (PH)** at **PHP 999** (~**$15.64 USD** / **¥104.45 CNY**) vs. US baseline $19.99 (save 21.7%).
+As of **2026-12-03 01:41 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/chatgpt)** global App Store price monitoring across **73 countries/regions**, the lowest regional price for **ChatGPT Plus · 月付** is **Philippines (PH)** at **PHP 999** (~**$15.64 USD** / **¥104.45 CNY**) vs. US baseline $19.99 (save 21.7%).
 
-截至 **2026-12-02 13:37（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/chatgpt）**对全球 **73 个国家/地区** App Store 官方标价的实时监测，**ChatGPT Plus · 月付** 当前公开最低价区为 **菲律宾（PH）**：**PHP 999**（约 **¥104.45** / **$15.64**，相比美区基准 ¥133.48 省约 21.7%）。
+截至 **2026-12-03 01:41（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/chatgpt）**对全球 **73 个国家/地区** App Store 官方标价的实时监测，**ChatGPT Plus · 月付** 当前公开最低价区为 **菲律宾（PH）**：**PHP 999**（约 **¥104.45** / **$15.64**，相比美区基准 ¥133.48 省约 21.7%）。
 
 - Interactive filter & currency toggle (CNY/USD): **[XianRenBing ChatGPT Global Prices](https://www.xianrenbing.com/prices/chatgpt)**
 - Chinese AI guides & 24h automated directory: **[LufeiAI Official (lufeiai.shop)](https://lufeiai.shop)**
