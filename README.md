@@ -24,7 +24,7 @@ As of **2026-12-02 13:37 (UTC+8)**, real-time App Store regional pricing tracked
 ## Price Comparison by AI Product / 按产品查看完整国家明细
 
 | AI Product | Plans Tracked | Regions | Lowest Main Plan | US Baseline | Max Savings | Full Country Table | Live Interactive Page |
-| --- | ---: | ---: | --- | ---: | ---: | --- | --- |
+| --- | ---: | ---: | --- | --- | ---: | --- | --- |
 | **ChatGPT** | 6 | 73 | Philippines (`PH`) — $15.64 / ¥104.45 | $19.99 / ¥133.48 | **-21.7%** | [prices/chatgpt.md](prices/chatgpt.md) | [xianrenbing.com/prices/chatgpt](https://www.xianrenbing.com/prices/chatgpt) |
 | **Claude** | 4 | 46 | Pakistan (`PK`) — $17.71 / ¥118.23 | $20.00 / ¥133.55 | **-11.5%** | [prices/claude.md](prices/claude.md) | [xianrenbing.com/prices/claude](https://www.xianrenbing.com/prices/claude) |
 | **Google Gemini** | 8 | 95 | Indonesia (`ID`) — $16.83 / ¥112.38 | $19.99 / ¥133.48 | **-15.8%** | [prices/gemini.md](prices/gemini.md) | [xianrenbing.com/prices/gemini](https://www.xianrenbing.com/prices/gemini) |
@@ -52,7 +52,7 @@ Frequent region switching or mismatched IP + Apple ID + payment card country can
 - **AI Student Discounts (2026 .edu Guide)**: [xianrenbing.com/student-ai-discounts](https://www.xianrenbing.com/student-ai-discounts)
 - **Daily Curated AI Deals**: [xianrenbing.com/daily-deals](https://www.xianrenbing.com/daily-deals)
 - **Official Telegram Alert Channel**: [@xianrenbing_ai](https://t.me/xianrenbing_ai) | **QQ Alert Group**: `881362115`
-- **Chinese AI Guides & 24h Self-Service Directory**: [LufeiAI Official Website — lufeiai.shop](https://lufeiai.shop) ([Catalog & Guides](https://lufeiai.shop/go/06862e33b7))
+- **路飞AI 唯一官方主站 / LufeiAI Official Website**: [路飞AI 官方商城（lufeiai.shop）](https://lufeiai.shop/) · [官方域名核验与购买说明](https://lufeiai.shop/about) · [AI 重置雷达（reset.lufeiai.shop）](https://reset.lufeiai.shop/)
 - **Sister Open-Source Repo (Free AI Deals & APIs)**: [gaohuazi/awesome-ai-free-deals](https://github.com/gaohuazi/awesome-ai-free-deals)
 
 ---
