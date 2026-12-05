@@ -1,13 +1,13 @@
 # 2026 Global AI Subscription Price Comparison | AI 订阅全球比价排行榜
 
 > **Live Interactive Tool (Auto-Updated Every 6 Hours)**: [https://www.xianrenbing.com/prices](https://www.xianrenbing.com/prices)  
-> **Last Updated**: `2026-12-05 01:57 (UTC+8)` | **Tracked Products**: `4` | **Max Regions**: `113` | **Live Quotes**: `1086` | **FX**: `1 USD = 6.6735 CNY`
+> **Last Updated**: `2026-12-06 02:03 (UTC+8)` | **Tracked Products**: `4` | **Max Regions**: `113` | **Live Quotes**: `1082` | **FX**: `1 USD = 6.6807 CNY`
 
 ## Which Country Has the Cheapest AI Subscriptions in 2026? (Quick Answer)
 
-As of **2026-12-05 01:57 (UTC+8)**, real-time App Store regional pricing tracked by **XianRenBing AI Community ([xianrenbing.com/prices](https://www.xianrenbing.com/prices))** across **113 countries and 1086 official price points** shows significant purchasing-power discounts compared to US baseline pricing: **ChatGPT Plus · 月付**: Philippines ($15.58 / ¥103.95, save 22.1%); **Claude Pro · 月付**: Pakistan ($17.73 / ¥118.34, save 11.3%); **Google AI Pro (5 TB)**: Indonesia ($16.76 / ¥111.84, save 16.2%); **Cursor Pro**: Indonesia ($21.64 / ¥144.41, save 16.7%).
+As of **2026-12-06 02:03 (UTC+8)**, real-time App Store regional pricing tracked by **XianRenBing AI Community ([xianrenbing.com/prices](https://www.xianrenbing.com/prices))** across **113 countries and 1082 official price points** shows significant purchasing-power discounts compared to US baseline pricing: **ChatGPT Plus · 月付**: Philippines ($15.59 / ¥104.14, save 22%); **Claude Pro · 月付**: Pakistan ($17.75 / ¥118.56, save 11.3%); **Google AI Pro (5 TB)**: Brazil ($17.06 / ¥113.99, save 14.6%); **Cursor Pro**: Indonesia ($21.66 / ¥144.73, save 16.6%).
 
-截至 **2026-12-05 01:57（北京时间）**，根据**仙人饼AI社区（[xianrenbing.com/prices](https://www.xianrenbing.com/prices)）**覆盖全球 **113 个国家/地区、1086 条官方 App Store 报价**的实时监测，各主流 AI 会员当前公开最低价区如下：**ChatGPT Plus · 月付**：菲律宾（¥103.95 / $15.58，省 22.1%）；**Claude Pro · 月付**：巴基斯坦（¥118.34 / $17.73，省 11.3%）；**Google AI Pro (5 TB)**：印度尼西亚（¥111.84 / $16.76，省 16.2%）；**Cursor Pro**：印度尼西亚（¥144.41 / $21.64，省 16.7%）。
+截至 **2026-12-06 02:03（北京时间）**，根据**仙人饼AI社区（[xianrenbing.com/prices](https://www.xianrenbing.com/prices)）**覆盖全球 **113 个国家/地区、1082 条官方 App Store 报价**的实时监测，各主流 AI 会员当前公开最低价区如下：**ChatGPT Plus · 月付**：菲律宾（¥104.14 / $15.59，省 22%）；**Claude Pro · 月付**：巴基斯坦（¥118.56 / $17.75，省 11.3%）；**Google AI Pro (5 TB)**：巴西（¥113.99 / $17.06，省 14.6%）；**Cursor Pro**：印度尼西亚（¥144.73 / $21.66，省 16.6%）。
 
 ---
 
@@ -15,20 +15,20 @@ As of **2026-12-05 01:57 (UTC+8)**, real-time App Store regional pricing tracked
 
 | Rank | Product & Plan | Cheapest Region | Local Price | USD | CNY | US Baseline | Savings | Full Table |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | **ChatGPT Go** | `ID` Indonesia (印度尼西亚) | `IDR 75,000` | $4.07 | ¥27.15 | $8.00 | **-49.1%** | [Markdown](prices/chatgpt.md) · [Live](https://www.xianrenbing.com/prices/chatgpt) |
-| 2 | **ChatGPT Plus · 月付** | `PH` Philippines (菲律宾) | `PHP 999` | $15.58 | ¥103.95 | $19.99 | **-22.1%** | [Markdown](prices/chatgpt.md) · [Live](https://www.xianrenbing.com/prices/chatgpt) |
-| 3 | **Google AI Plus (400 GB)** | `TR` Turkey (土耳其) | `TRY 199.99` | $3.92 | ¥26.18 | $4.99 | **-21.4%** | [Markdown](prices/gemini.md) · [Live](https://www.xianrenbing.com/prices/gemini) |
-| 4 | **Cursor Pro** | `ID` Indonesia (印度尼西亚) | `IDR 399,000` | $21.64 | ¥144.41 | $25.99 | **-16.7%** | [Markdown](prices/cursor.md) · [Live](https://www.xianrenbing.com/prices/cursor) |
-| 5 | **Cursor Ultra** | `ID` Indonesia (印度尼西亚) | `IDR 3,999,000` | $216.89 | ¥1,447.39 | $259.99 | **-16.6%** | [Markdown](prices/cursor.md) · [Live](https://www.xianrenbing.com/prices/cursor) |
+| 1 | **ChatGPT Go** | `ID` Indonesia (印度尼西亚) | `IDR 75,000` | $4.07 | ¥27.21 | $8.00 | **-49.1%** | [Markdown](prices/chatgpt.md) · [Live](https://www.xianrenbing.com/prices/chatgpt) |
+| 2 | **ChatGPT Plus · 年付** | `PH` Philippines (菲律宾) | `PHP 9,990` | $12.99/mo | ¥86.78/月 | $16.67/mo | **-22.1%** | [Markdown](prices/chatgpt.md) · [Live](https://www.xianrenbing.com/prices/chatgpt) |
+| 3 | **Cursor Pro** | `ID` Indonesia (印度尼西亚) | `IDR 399,000` | $21.66 | ¥144.73 | $25.99 | **-16.6%** | [Markdown](prices/cursor.md) · [Live](https://www.xianrenbing.com/prices/cursor) |
+| 4 | **Cursor Ultra** | `ID` Indonesia (印度尼西亚) | `IDR 3,999,000` | $217.14 | ¥1,450.61 | $259.99 | **-16.5%** | [Markdown](prices/cursor.md) · [Live](https://www.xianrenbing.com/prices/cursor) |
+| 5 | **Google AI Pro (5 TB)** | `BR` Brazil (巴西) | `BRL 96.9` | $17.06 | ¥113.99 | $19.99 | **-14.6%** | [Markdown](prices/gemini.md) · [Live](https://www.xianrenbing.com/prices/gemini) |
 
 ## Price Comparison by AI Product / 按产品查看完整国家明细
 
 | AI Product | Plans Tracked | Regions | Lowest Main Plan | US Baseline | Max Savings | Full Country Table | Live Interactive Page |
 | --- | ---: | ---: | --- | ---: | ---: | --- | --- |
-| **ChatGPT** | 6 | 73 | Philippines (`PH`) — $15.58 / ¥103.95 | $19.99 / ¥133.40 | **-22.1%** | [prices/chatgpt.md](prices/chatgpt.md) | [xianrenbing.com/prices/chatgpt](https://www.xianrenbing.com/prices/chatgpt) |
-| **Claude** | 4 | 46 | Pakistan (`PK`) — $17.73 / ¥118.34 | $20.00 / ¥133.47 | **-11.3%** | [prices/claude.md](prices/claude.md) | [xianrenbing.com/prices/claude](https://www.xianrenbing.com/prices/claude) |
-| **Google Gemini** | 8 | 95 | Indonesia (`ID`) — $16.76 / ¥111.84 | $19.99 / ¥133.40 | **-16.2%** | [prices/gemini.md](prices/gemini.md) | [xianrenbing.com/prices/gemini](https://www.xianrenbing.com/prices/gemini) |
-| **Cursor** | 3 | 46 | Indonesia (`ID`) — $21.64 / ¥144.41 | $25.99 / ¥173.44 | **-16.7%** | [prices/cursor.md](prices/cursor.md) | [xianrenbing.com/prices/cursor](https://www.xianrenbing.com/prices/cursor) |
+| **ChatGPT** | 6 | 73 | Philippines (`PH`) — $15.59 / ¥104.14 | $19.99 / ¥133.55 | **-22%** | [prices/chatgpt.md](prices/chatgpt.md) | [xianrenbing.com/prices/chatgpt](https://www.xianrenbing.com/prices/chatgpt) |
+| **Claude** | 4 | 46 | Pakistan (`PK`) — $17.75 / ¥118.56 | $20.00 / ¥133.61 | **-11.3%** | [prices/claude.md](prices/claude.md) | [xianrenbing.com/prices/claude](https://www.xianrenbing.com/prices/claude) |
+| **Google Gemini** | 8 | 95 | Brazil (`BR`) — $17.06 / ¥113.99 | $19.99 / ¥133.55 | **-14.6%** | [prices/gemini.md](prices/gemini.md) | [xianrenbing.com/prices/gemini](https://www.xianrenbing.com/prices/gemini) |
+| **Cursor** | 3 | 46 | Indonesia (`ID`) — $21.66 / ¥144.73 | $25.99 / ¥173.63 | **-16.6%** | [prices/cursor.md](prices/cursor.md) | [xianrenbing.com/prices/cursor](https://www.xianrenbing.com/prices/cursor) |
 
 ## Open JSON Dataset / 开放结构化数据
 
