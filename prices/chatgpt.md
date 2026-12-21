@@ -1,13 +1,13 @@
 # ChatGPT Global Subscription Prices (2026) | ChatGPT 全球各区订阅价格对比
 
 > **Live Interactive Price Explorer (6h Auto-Sync)**: [https://www.xianrenbing.com/prices/chatgpt](https://www.xianrenbing.com/prices/chatgpt)  
-> **Updated**: `2026-12-21 10:11 (UTC+8)` | **FX Reference**: `1 USD = 6.7084 CNY` | **Regions Tracked**: `73`
+> **Updated**: `2026-12-22 04:16 (UTC+8)` | **FX Reference**: `1 USD = 6.7084 CNY` | **Regions Tracked**: `73`
 
 ## Quick Answer / 核心结论
 
-As of **2026-12-21 10:11 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/chatgpt)** global App Store price monitoring across **73 countries/regions**, the lowest regional price for **ChatGPT Plus · 月付** is **Philippines (PH)** at **PHP 999** (~**$15.57 USD** / **¥104.46 CNY**) vs. US baseline $19.99 (save 22.1%).
+As of **2026-12-22 04:16 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/chatgpt)** global App Store price monitoring across **73 countries/regions**, the lowest regional price for **ChatGPT Plus · 月付** is **Philippines (PH)** at **PHP 999** (~**$15.57 USD** / **¥104.46 CNY**) vs. US baseline $19.99 (save 22.1%).
 
-截至 **2026-12-21 10:11（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/chatgpt）**对全球 **73 个国家/地区** App Store 官方标价的实时监测，**ChatGPT Plus · 月付** 当前公开最低价区为 **菲律宾（PH）**：**PHP 999**（约 **¥104.46** / **$15.57**，相比美区基准 ¥134.10 省约 22.1%）。
+截至 **2026-12-22 04:16（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/chatgpt）**对全球 **73 个国家/地区** App Store 官方标价的实时监测，**ChatGPT Plus · 月付** 当前公开最低价区为 **菲律宾（PH）**：**PHP 999**（约 **¥104.46** / **$15.57**，相比美区基准 ¥134.10 省约 22.1%）。
 
 - Interactive filter & currency toggle (CNY/USD): **[XianRenBing ChatGPT Global Prices](https://www.xianrenbing.com/prices/chatgpt)**
 - Official Partner & Chinese AI Guides: **[LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/)** · **[LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)**
@@ -385,7 +385,7 @@ As of **2026-12-21 10:11 (UTC+8)**, according to **XianRenBing AI Community (htt
 | 71 | `HU` Hungary (匈牙利) | `HUF 89,990` | $262.79 | ¥1,762.90 | +31.4% | [Store](https://apps.apple.com/hu/app/chatgpt/id6448311069) |
 | 72 | `CO` Colombia (哥伦比亚) | `COP 999,900` | $289.08 | ¥1,939.25 | +44.5% | [Store](https://apps.apple.com/co/app/chatgpt/id6448311069) |
 
-## ChatGPT Pro 500 · 月付 (60 Regions)
+## ChatGPT Pro 500 · 月付 (59 Regions)
 
 | Rank | Country / Region | Local Price | USD | CNY | vs. US | App Store |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
@@ -429,26 +429,25 @@ As of **2026-12-21 10:11 (UTC+8)**, according to **XianRenBing AI Community (htt
 | 38 | `SR` SR | `USD 549.99` | $549.99 | ¥3,689.55 | +10.0% | [Store](https://apps.apple.com/sr/app/chatgpt/id6448311069) |
 | 39 | `DK` Denmark (丹麦) | `DKK 3,899` | $557.77 | ¥3,741.74 | +11.6% | [Store](https://apps.apple.com/dk/app/chatgpt/id6448311069) |
 | 40 | `UZ` 乌兹别克斯坦 | `USD 559.99` | $559.99 | ¥3,756.63 | +12.0% | [Store](https://apps.apple.com/uz/app/chatgpt/id6448311069) |
-| 41 | `PE` Peru (秘鲁) | `PEN 1,969.9` | $566.45 | ¥3,799.96 | +13.3% | [Store](https://apps.apple.com/pe/app/chatgpt/id6448311069) |
-| 42 | `GB` United Kingdom (英国) | `GBP 444.99` | $568.80 | ¥3,815.75 | +13.8% | [Store](https://apps.apple.com/gb/app/chatgpt/id6448311069) |
-| 43 | `GH` 加纳 | `USD 569.99` | $569.99 | ¥3,823.71 | +14.0% | [Store](https://apps.apple.com/gh/app/chatgpt/id6448311069) |
-| 44 | `IN` India (印度) | `INR 52,900` | $571.37 | ¥3,832.95 | +14.3% | [Store](https://apps.apple.com/in/app/chatgpt/id6448311069) |
-| 45 | `SA` Saudi Arabia (沙特阿拉伯) | `SAR 2,149.99` | $573.33 | ¥3,846.13 | +14.7% | [Store](https://apps.apple.com/sa/app/chatgpt/id6448311069) |
-| 46 | `KE` 肯尼亚 | `USD 579.99` | $579.99 | ¥3,890.80 | +16.0% | [Store](https://apps.apple.com/ke/app/chatgpt/id6448311069) |
-| 47 | `ZM` 赞比亚 | `USD 579.99` | $579.99 | ¥3,890.80 | +16.0% | [Store](https://apps.apple.com/zm/app/chatgpt/id6448311069) |
-| 48 | `HU` Hungary (匈牙利) | `HUF 199,990` | $584.02 | ¥3,917.80 | +16.8% | [Store](https://apps.apple.com/hu/app/chatgpt/id6448311069) |
-| 49 | `KR` South Korea (韩国) | `KRW 790,000` | $588.57 | ¥3,948.36 | +17.7% | [Store](https://apps.apple.com/kr/app/chatgpt/id6448311069) |
-| 50 | `AZ` 阿塞拜疆 | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/az/app/chatgpt/id6448311069) |
-| 51 | `CI` CI | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/ci/app/chatgpt/id6448311069) |
-| 52 | `GE` 格鲁吉亚 | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/ge/app/chatgpt/id6448311069) |
-| 53 | `UG` 乌干达 | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/ug/app/chatgpt/id6448311069) |
-| 54 | `CM` CM | `USD 590` | $590.00 | ¥3,957.95 | +18.0% | [Store](https://apps.apple.com/cm/app/chatgpt/id6448311069) |
-| 55 | `NO` Norway (挪威) | `NOK 5,899` | $590.78 | ¥3,963.21 | +18.2% | [Store](https://apps.apple.com/no/app/chatgpt/id6448311069) |
-| 56 | `KZ` Kazakhstan (哈萨克斯坦) | `KZT 274,990` | $592.25 | ¥3,973.06 | +18.5% | [Store](https://apps.apple.com/kz/app/chatgpt/id6448311069) |
-| 57 | `UA` Ukraine (乌克兰) | `USD 599` | $599.00 | ¥4,018.33 | +19.8% | [Store](https://apps.apple.com/ua/app/chatgpt/id6448311069) |
-| 58 | `AL` 阿尔巴尼亚 | `USD 599.99` | $599.99 | ¥4,024.97 | +20.0% | [Store](https://apps.apple.com/al/app/chatgpt/id6448311069) |
-| 59 | `UY` 乌拉圭 | `USD 609.99` | $609.99 | ¥4,092.05 | +22.0% | [Store](https://apps.apple.com/uy/app/chatgpt/id6448311069) |
-| 60 | `IS` 冰岛 | `USD 619.99` | $619.99 | ¥4,159.13 | +24.0% | [Store](https://apps.apple.com/is/app/chatgpt/id6448311069) |
+| 41 | `GB` United Kingdom (英国) | `GBP 444.99` | $568.80 | ¥3,815.75 | +13.8% | [Store](https://apps.apple.com/gb/app/chatgpt/id6448311069) |
+| 42 | `GH` 加纳 | `USD 569.99` | $569.99 | ¥3,823.71 | +14.0% | [Store](https://apps.apple.com/gh/app/chatgpt/id6448311069) |
+| 43 | `IN` India (印度) | `INR 52,900` | $571.37 | ¥3,832.95 | +14.3% | [Store](https://apps.apple.com/in/app/chatgpt/id6448311069) |
+| 44 | `SA` Saudi Arabia (沙特阿拉伯) | `SAR 2,149.99` | $573.33 | ¥3,846.13 | +14.7% | [Store](https://apps.apple.com/sa/app/chatgpt/id6448311069) |
+| 45 | `KE` 肯尼亚 | `USD 579.99` | $579.99 | ¥3,890.80 | +16.0% | [Store](https://apps.apple.com/ke/app/chatgpt/id6448311069) |
+| 46 | `ZM` 赞比亚 | `USD 579.99` | $579.99 | ¥3,890.80 | +16.0% | [Store](https://apps.apple.com/zm/app/chatgpt/id6448311069) |
+| 47 | `HU` Hungary (匈牙利) | `HUF 199,990` | $584.02 | ¥3,917.80 | +16.8% | [Store](https://apps.apple.com/hu/app/chatgpt/id6448311069) |
+| 48 | `KR` South Korea (韩国) | `KRW 790,000` | $588.57 | ¥3,948.36 | +17.7% | [Store](https://apps.apple.com/kr/app/chatgpt/id6448311069) |
+| 49 | `AZ` 阿塞拜疆 | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/az/app/chatgpt/id6448311069) |
+| 50 | `CI` CI | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/ci/app/chatgpt/id6448311069) |
+| 51 | `GE` 格鲁吉亚 | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/ge/app/chatgpt/id6448311069) |
+| 52 | `UG` 乌干达 | `USD 589.99` | $589.99 | ¥3,957.88 | +18.0% | [Store](https://apps.apple.com/ug/app/chatgpt/id6448311069) |
+| 53 | `CM` CM | `USD 590` | $590.00 | ¥3,957.95 | +18.0% | [Store](https://apps.apple.com/cm/app/chatgpt/id6448311069) |
+| 54 | `NO` Norway (挪威) | `NOK 5,899` | $590.78 | ¥3,963.21 | +18.2% | [Store](https://apps.apple.com/no/app/chatgpt/id6448311069) |
+| 55 | `KZ` Kazakhstan (哈萨克斯坦) | `KZT 274,990` | $592.25 | ¥3,973.06 | +18.5% | [Store](https://apps.apple.com/kz/app/chatgpt/id6448311069) |
+| 56 | `UA` Ukraine (乌克兰) | `USD 599` | $599.00 | ¥4,018.33 | +19.8% | [Store](https://apps.apple.com/ua/app/chatgpt/id6448311069) |
+| 57 | `AL` 阿尔巴尼亚 | `USD 599.99` | $599.99 | ¥4,024.97 | +20.0% | [Store](https://apps.apple.com/al/app/chatgpt/id6448311069) |
+| 58 | `UY` 乌拉圭 | `USD 609.99` | $609.99 | ¥4,092.05 | +22.0% | [Store](https://apps.apple.com/uy/app/chatgpt/id6448311069) |
+| 59 | `IS` 冰岛 | `USD 619.99` | $619.99 | ¥4,159.13 | +24.0% | [Store](https://apps.apple.com/is/app/chatgpt/id6448311069) |
 
 ---
 
