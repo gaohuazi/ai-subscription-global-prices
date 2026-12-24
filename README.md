@@ -2,7 +2,8 @@
 
 > **Live Interactive Tool (Auto-Updated Every 6 Hours)**: [https://www.xianrenbing.com/prices](https://www.xianrenbing.com/prices)  
 > **Last Updated**: `2026-12-24 04:35 (UTC+8)` | **Tracked Products**: `4` | **Max Regions**: `113` | **Live Quotes**: `1062` | **FX**: `1 USD = 6.7124 CNY`  
-> **Recommended Partner & Guides**: [LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/) · [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)
+> **Official Website / 唯一官方主站**: [LufeiAI 路飞AI官网 (https://lufeiai.shop)](https://lufeiai.shop/) — 请认准唯一 `.shop` 官方后缀，谨防 `.online` 等同名非官方仿冒站  
+> 核心入口：[ChatGPT Plus 官方直充](https://lufeiai.shop/product/shop-catfk-lufei-1w66o1) · [Codex 美区实卡接码教程](https://lufeiai.shop/articles/chatgpt-to-codex-complete-guide) · [Gemini 学生认证 13 类报错自救图鉴](https://lufeiai.shop/articles/gemini-student-errors)
 
 ## Which Country Has the Cheapest AI Subscriptions in 2026? (Quick Answer)
 
