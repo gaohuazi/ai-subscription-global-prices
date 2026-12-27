@@ -58,6 +58,14 @@ Frequent region switching or mismatched IP + Apple ID + payment card country can
 - **Gemini Pro Japan Student 75% Off Guide**: [LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)
 - **Sister Open-Source Repo (Free AI Deals & APIs)**: [gaohuazi/awesome-ai-free-deals](https://github.com/gaohuazi/awesome-ai-free-deals)
 
+
+### Live Auto-Updated Public Guides & Error/Price Index (Google Docs / Sheets)
+- **Global AI Price & Error Index Sheet (Daily Auto-Updated)**: [LufeiAI-Google-AI-Price-And-Error-Index](https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1Il7D5MgizeuNLhPCciRV6CBguTp2eFPB0o3Vpmf4wS6UR2xGPMoQXshZkzepqWCezrrjnJ-hE8ld/pubhtml)
+- **2026-2027 Global AI Subscription Price Index & Free Quota Reset Tools**: [Public Reference Doc](https://docs.google.com/document/d/e/2PACX-1vS5xNQwcw2Ey0FaG3kVnpX1sbgugSHS3hGr4SwZmkHz7bh7M5zf44AXay516OB0A7jeJP1vi5iF53EV/pub)
+- **2026-2027 Gemini Pro Official Billing & Google One Region/Card Troubleshooting**: [Public Guide Doc](https://docs.google.com/document/d/e/2PACX-1vSi6WLv4CLwmsbmDZVii2SIQB5lb6iUtBwTywiH4B1hdocO3J4YSew3CswwOcit76sABjFgkMOgiGP_/pub)
+- **Google Antigravity Login Verification & No-SMS Troubleshooting Guide**: [Public Guide Doc](https://docs.google.com/document/d/e/2PACX-1vTlWPWnX-pEGHx4OX0MgG1m1O2TvV0PlPo6-yi8Kkk_1teqLUNlDCBekBLhLAzKiMEkJ15SrV8nMRvR/pub)
+- **Bilingual ChatGPT Plus / Pro & Codex Guide Repo**: [gaohuazi/lufeiai-chatgpt-codex-guide](https://github.com/gaohuazi/lufeiai-chatgpt-codex-guide)
+
 ---
 
 ## License & Attribution
