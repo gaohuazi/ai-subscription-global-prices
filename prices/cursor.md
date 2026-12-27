@@ -1,13 +1,13 @@
 # Cursor Global Subscription Prices (2026) | Cursor 全球各区订阅价格对比
 
 > **Live Interactive Price Explorer (6h Auto-Sync)**: [https://www.xianrenbing.com/prices/cursor](https://www.xianrenbing.com/prices/cursor)  
-> **Updated**: `2026-12-27 10:59 (UTC+8)` | **FX Reference**: `1 USD = 6.6903 CNY` | **Regions Tracked**: `46`
+> **Updated**: `2026-12-28 05:18 (UTC+8)` | **FX Reference**: `1 USD = 6.6903 CNY` | **Regions Tracked**: `46`
 
 ## Quick Answer / 核心结论
 
-As of **2026-12-27 10:59 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/cursor)** global App Store price monitoring across **46 countries/regions**, the lowest regional price for **Cursor Pro · 月付** is **Indonesia (ID)** at **IDR 399,000** (~**$21.65 USD** / **¥144.83 CNY**) vs. US baseline $25.99 (save 16.7%).
+As of **2026-12-28 05:18 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/cursor)** global App Store price monitoring across **46 countries/regions**, the lowest regional price for **Cursor Pro · 月付** is **Indonesia (ID)** at **IDR 399,000** (~**$21.65 USD** / **¥144.83 CNY**) vs. US baseline $25.99 (save 16.7%).
 
-截至 **2026-12-27 10:59（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/cursor）**对全球 **46 个国家/地区** App Store 官方标价的实时监测，**Cursor Pro · 月付** 当前公开最低价区为 **印度尼西亚（ID）**：**IDR 399,000**（约 **¥144.83** / **$21.65**，相比美区基准 ¥173.88 省约 16.7%）。
+截至 **2026-12-28 05:18（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/cursor）**对全球 **46 个国家/地区** App Store 官方标价的实时监测，**Cursor Pro · 月付** 当前公开最低价区为 **印度尼西亚（ID）**：**IDR 399,000**（约 **¥144.83** / **$21.65**，相比美区基准 ¥173.88 省约 16.7%）。
 
 - Interactive filter & currency toggle (CNY/USD): **[XianRenBing Cursor Global Prices](https://www.xianrenbing.com/prices/cursor)**
 - Official Partner & Chinese AI Guides: **[LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/)** · **[LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)**

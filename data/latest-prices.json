@@ -2,13 +2,13 @@
   "source": "https://www.xianrenbing.com/prices",
   "maintained_by": "XianRenBing AI Community (https://www.xianrenbing.com)",
   "official_partner": "https://lufeiai.shop/",
-  "updated_at": "2026-12-27T02:59:33.641913+00:00",
-  "updated_cst": "2026-12-27 10:59",
+  "updated_at": "2026-12-27T21:18:04.464723+00:00",
+  "updated_cst": "2026-12-28 05:18",
   "fx_usd_cny": 6.6903,
   "total_tools": 4,
   "total_plans": 19,
   "total_regions": 113,
-  "total_quotes": 1056,
+  "total_quotes": 1052,
   "top_savings": [
     {
       "tool_slug": "chatgpt",
@@ -320,7 +320,7 @@
               "monthly_cny": 36.73,
               "monthly_usd": 5.49,
               "source": "https://apps.apple.com/kh/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": -31.4
             },
             {
@@ -424,7 +424,7 @@
               "monthly_cny": 40.08,
               "monthly_usd": 5.99,
               "source": "https://apps.apple.com/gh/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": -25.1
             },
             {
@@ -450,7 +450,7 @@
               "monthly_cny": 40.08,
               "monthly_usd": 5.99,
               "source": "https://apps.apple.com/tj/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": -25.1
             },
             {
@@ -632,7 +632,7 @@
               "monthly_cny": 48.61,
               "monthly_usd": 7.27,
               "source": "https://apps.apple.com/co/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": -9.2
             },
             {
@@ -1048,7 +1048,7 @@
               "monthly_cny": 61.31,
               "monthly_usd": 9.16,
               "source": "https://apps.apple.com/dk/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 14.6
             },
             {
@@ -1074,7 +1074,7 @@
               "monthly_cny": 65.14,
               "monthly_usd": 9.74,
               "source": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 21.7
             },
             {
@@ -1117,8 +1117,8 @@
           "tier_badge": "主力推荐",
           "tier_desc": "个人日常主力 · 支持月付 / 年付",
           "is_popular": true,
-          "region_count": 64,
-          "cheaper_count": 13,
+          "region_count": 63,
+          "cheaper_count": 12,
           "us_cny": 133.74,
           "us_usd": 19.99,
           "us_monthly_cny": 133.74,
@@ -1210,19 +1210,6 @@
               "source": "https://apps.apple.com/jp/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": -7.3
-            },
-            {
-              "region": "EG",
-              "region_name": "埃及",
-              "amount": 999.99,
-              "currency": "EGP",
-              "cny": 124.17,
-              "usd": 18.56,
-              "monthly_cny": 124.17,
-              "monthly_usd": 18.56,
-              "source": "https://apps.apple.com/eg/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": -7.2
             },
             {
               "region": "ID",
@@ -1390,7 +1377,7 @@
               "monthly_cny": 133.74,
               "monthly_usd": 19.99,
               "source": "https://apps.apple.com/kh/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -1559,7 +1546,7 @@
               "monthly_cny": 145.31,
               "monthly_usd": 21.72,
               "source": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 8.7
             },
             {
@@ -1680,19 +1667,6 @@
               "diff_pct": 15.0
             },
             {
-              "region": "GE",
-              "region_name": "格鲁吉亚",
-              "amount": 22.99,
-              "currency": "USD",
-              "cny": 153.81,
-              "usd": 22.99,
-              "monthly_cny": 153.81,
-              "monthly_usd": 22.99,
-              "source": "https://apps.apple.com/ge/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": 15.0
-            },
-            {
               "region": "GH",
               "region_name": "加纳",
               "amount": 22.99,
@@ -1702,7 +1676,7 @@
               "monthly_cny": 153.81,
               "monthly_usd": 22.99,
               "source": "https://apps.apple.com/gh/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 15.0
             },
             {
@@ -1741,7 +1715,7 @@
               "monthly_cny": 153.81,
               "monthly_usd": 22.99,
               "source": "https://apps.apple.com/tj/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 15.0
             },
             {
@@ -1834,6 +1808,19 @@
               "source": "https://apps.apple.com/my/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": 20.2
+            },
+            {
+              "region": "PL",
+              "region_name": "波兰",
+              "amount": 99.99,
+              "currency": "PLN",
+              "cny": 161.78,
+              "usd": 24.18,
+              "monthly_cny": 161.78,
+              "monthly_usd": 24.18,
+              "source": "https://apps.apple.com/pl/app/chatgpt/id6448311069",
+              "stale": false,
+              "diff_pct": 21.0
             },
             {
               "region": "BA",
@@ -1936,7 +1923,7 @@
               "monthly_cny": 171.47,
               "monthly_usd": 25.63,
               "source": "https://apps.apple.com/dk/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 28.2
             },
             {
@@ -1962,7 +1949,7 @@
               "monthly_cny": 195.02,
               "monthly_usd": 29.15,
               "source": "https://apps.apple.com/co/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 45.8
             }
           ]
@@ -1979,8 +1966,8 @@
           "tier_badge": "主力推荐",
           "tier_desc": "个人日常主力 · 支持月付 / 年付",
           "is_popular": true,
-          "region_count": 64,
-          "cheaper_count": 11,
+          "region_count": 63,
+          "cheaper_count": 10,
           "us_cny": 1338.07,
           "us_usd": 200.0,
           "us_monthly_cny": 111.51,
@@ -2059,19 +2046,6 @@
               "source": "https://apps.apple.com/jp/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": -7.4
-            },
-            {
-              "region": "EG",
-              "region_name": "埃及",
-              "amount": 9999.99,
-              "currency": "EGP",
-              "cny": 1241.75,
-              "usd": 185.6,
-              "monthly_cny": 103.48,
-              "monthly_usd": 15.47,
-              "source": "https://apps.apple.com/eg/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": -7.2
             },
             {
               "region": "ID",
@@ -2226,7 +2200,7 @@
               "monthly_cny": 111.51,
               "monthly_usd": 16.67,
               "source": "https://apps.apple.com/kh/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -2239,7 +2213,7 @@
               "monthly_cny": 111.51,
               "monthly_usd": 16.67,
               "source": "https://apps.apple.com/tj/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -2473,7 +2447,7 @@
               "monthly_cny": 124.85,
               "monthly_usd": 18.66,
               "source": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 12.0
             },
             {
@@ -2566,6 +2540,19 @@
               "source": "https://apps.apple.com/my/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": 20.2
+            },
+            {
+              "region": "PL",
+              "region_name": "波兰",
+              "amount": 999.99,
+              "currency": "PLN",
+              "cny": 1617.91,
+              "usd": 241.83,
+              "monthly_cny": 134.83,
+              "monthly_usd": 20.15,
+              "source": "https://apps.apple.com/pl/app/chatgpt/id6448311069",
+              "stale": false,
+              "diff_pct": 20.9
             },
             {
               "region": "BA",
@@ -2672,19 +2659,6 @@
               "diff_pct": 25.0
             },
             {
-              "region": "GE",
-              "region_name": "格鲁吉亚",
-              "amount": 250.0,
-              "currency": "USD",
-              "cny": 1672.58,
-              "usd": 250.0,
-              "monthly_cny": 139.38,
-              "monthly_usd": 20.83,
-              "source": "https://apps.apple.com/ge/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": 25.0
-            },
-            {
               "region": "GH",
               "region_name": "加纳",
               "amount": 250.0,
@@ -2694,7 +2668,7 @@
               "monthly_cny": 139.38,
               "monthly_usd": 20.83,
               "source": "https://apps.apple.com/gh/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 25.0
             },
             {
@@ -2785,7 +2759,7 @@
               "monthly_cny": 143.61,
               "monthly_usd": 21.47,
               "source": "https://apps.apple.com/dk/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 28.8
             },
             {
@@ -2824,7 +2798,7 @@
               "monthly_cny": 162.66,
               "monthly_usd": 24.31,
               "source": "https://apps.apple.com/co/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 45.9
             }
           ]
@@ -3049,7 +3023,7 @@
               "monthly_cny": 669.03,
               "monthly_usd": 100.0,
               "source": "https://apps.apple.com/tj/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -3309,7 +3283,7 @@
               "monthly_cny": 712.33,
               "monthly_usd": 106.47,
               "source": "https://apps.apple.com/co/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 6.5
             },
             {
@@ -3400,7 +3374,7 @@
               "monthly_cny": 735.87,
               "monthly_usd": 109.99,
               "source": "https://apps.apple.com/kh/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 10.0
             },
             {
@@ -3504,7 +3478,7 @@
               "monthly_cny": 755.82,
               "monthly_usd": 112.97,
               "source": "https://apps.apple.com/dk/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 13.0
             },
             {
@@ -3569,7 +3543,7 @@
               "monthly_cny": 769.32,
               "monthly_usd": 114.99,
               "source": "https://apps.apple.com/gh/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 15.0
             },
             {
@@ -3738,7 +3712,7 @@
               "monthly_cny": 796.7,
               "monthly_usd": 119.08,
               "source": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 19.1
             },
             {
@@ -4093,7 +4067,7 @@
               "monthly_cny": 1338.07,
               "monthly_usd": 200.0,
               "source": "https://apps.apple.com/kh/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -4132,7 +4106,7 @@
               "monthly_cny": 1338.07,
               "monthly_usd": 200.0,
               "source": "https://apps.apple.com/tj/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -4366,7 +4340,7 @@
               "monthly_cny": 1498.2,
               "monthly_usd": 223.94,
               "source": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 12.0
             },
             {
@@ -4626,7 +4600,7 @@
               "monthly_cny": 1672.58,
               "monthly_usd": 250.0,
               "source": "https://apps.apple.com/gh/app/chatgpt/id6448311069",
-              "stale": true,
+              "stale": false,
               "diff_pct": 25.0
             },
             {
@@ -4743,7 +4717,7 @@
               "monthly_cny": 1723.35,
               "monthly_usd": 257.59,
               "source": "https://apps.apple.com/dk/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 28.8
             },
             {
@@ -4769,7 +4743,7 @@
               "monthly_cny": 1951.94,
               "monthly_usd": 291.76,
               "source": "https://apps.apple.com/co/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 45.9
             }
           ]
@@ -4786,8 +4760,8 @@
           "tier_badge": "顶配算力",
           "tier_desc": "最高限额专属顶配档",
           "is_popular": false,
-          "region_count": 53,
-          "cheaper_count": 4,
+          "region_count": 51,
+          "cheaper_count": 5,
           "us_cny": 3345.16,
           "us_usd": 500.0,
           "us_monthly_cny": 3345.16,
@@ -4840,6 +4814,19 @@
               "source": "https://apps.apple.com/br/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": -7.9
+            },
+            {
+              "region": "IL",
+              "region_name": "以色列",
+              "amount": 1549.9,
+              "currency": "ILS",
+              "cny": 3144.85,
+              "usd": 470.06,
+              "monthly_cny": 3144.85,
+              "monthly_usd": 470.06,
+              "source": "https://apps.apple.com/il/app/chatgpt/id6448311069",
+              "stale": false,
+              "diff_pct": -6.0
             },
             {
               "region": "TH",
@@ -4968,7 +4955,7 @@
               "monthly_cny": 3345.16,
               "monthly_usd": 500.0,
               "source": "https://apps.apple.com/tj/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -4983,6 +4970,19 @@
               "source": "https://apps.apple.com/us/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": 0.0
+            },
+            {
+              "region": "EG",
+              "region_name": "埃及",
+              "amount": 26999.99,
+              "currency": "EGP",
+              "cny": 3352.72,
+              "usd": 501.13,
+              "monthly_cny": 3352.72,
+              "monthly_usd": 501.13,
+              "source": "https://apps.apple.com/eg/app/chatgpt/id6448311069",
+              "stale": false,
+              "diff_pct": 0.2
             },
             {
               "region": "NG",
@@ -5022,19 +5022,6 @@
               "source": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": 1.3
-            },
-            {
-              "region": "PH",
-              "region_name": "菲律宾",
-              "amount": 32490.0,
-              "currency": "PHP",
-              "cny": 3390.41,
-              "usd": 506.76,
-              "monthly_cny": 3390.41,
-              "monthly_usd": 506.76,
-              "source": "https://apps.apple.com/ph/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": 1.4
             },
             {
               "region": "ID",
@@ -5137,7 +5124,7 @@
               "monthly_cny": 3552.69,
               "monthly_usd": 531.02,
               "source": "https://apps.apple.com/co/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 6.2
             },
             {
@@ -5152,19 +5139,6 @@
               "source": "https://apps.apple.com/sg/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": 6.2
-            },
-            {
-              "region": "PL",
-              "region_name": "波兰",
-              "amount": 2199.0,
-              "currency": "PLN",
-              "cny": 3557.81,
-              "usd": 531.78,
-              "monthly_cny": 3557.81,
-              "monthly_usd": 531.78,
-              "source": "https://apps.apple.com/pl/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": 6.4
             },
             {
               "region": "TZ",
@@ -5215,7 +5189,7 @@
               "monthly_cny": 3679.61,
               "monthly_usd": 549.99,
               "source": "https://apps.apple.com/kh/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 10.0
             },
             {
@@ -5241,7 +5215,7 @@
               "monthly_cny": 3735.04,
               "monthly_usd": 558.27,
               "source": "https://apps.apple.com/dk/app/chatgpt/id6448311069",
-              "stale": false,
+              "stale": true,
               "diff_pct": 11.7
             },
             {
@@ -5258,6 +5232,19 @@
               "diff_pct": 12.0
             },
             {
+              "region": "PE",
+              "region_name": "秘鲁",
+              "amount": 1969.9,
+              "currency": "PEN",
+              "cny": 3780.17,
+              "usd": 565.02,
+              "monthly_cny": 3780.17,
+              "monthly_usd": 565.02,
+              "source": "https://apps.apple.com/pe/app/chatgpt/id6448311069",
+              "stale": false,
+              "diff_pct": 13.0
+            },
+            {
               "region": "IN",
               "region_name": "印度",
               "amount": 52900.0,
@@ -5269,19 +5256,6 @@
               "source": "https://apps.apple.com/in/app/chatgpt/id6448311069",
               "stale": false,
               "diff_pct": 13.8
-            },
-            {
-              "region": "GH",
-              "region_name": "加纳",
-              "amount": 569.99,
-              "currency": "USD",
-              "cny": 3813.42,
-              "usd": 569.99,
-              "monthly_cny": 3813.42,
-              "monthly_usd": 569.99,
-              "source": "https://apps.apple.com/gh/app/chatgpt/id6448311069",
-              "stale": true,
-              "diff_pct": 14.0
             },
             {
               "region": "SA",
@@ -5401,32 +5375,6 @@
               "diff_pct": 18.0
             },
             {
-              "region": "KR",
-              "region_name": "韩国",
-              "amount": 790000.0,
-              "currency": "KRW",
-              "cny": 3958.45,
-              "usd": 591.67,
-              "monthly_cny": 3958.45,
-              "monthly_usd": 591.67,
-              "source": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-              "stale": true,
-              "diff_pct": 18.3
-            },
-            {
-              "region": "NO",
-              "region_name": "挪威",
-              "amount": 5899.0,
-              "currency": "NOK",
-              "cny": 3964.67,
-              "usd": 592.6,
-              "monthly_cny": 3964.67,
-              "monthly_usd": 592.6,
-              "source": "https://apps.apple.com/no/app/chatgpt/id6448311069",
-              "stale": false,
-              "diff_pct": 18.5
-            },
-            {
               "region": "KZ",
               "region_name": "哈萨克斯坦",
               "amount": 274990.0,
@@ -5534,7 +5482,7 @@
           "min_monthly_usd": 15.58,
           "us_monthly_cny": 133.74,
           "us_monthly_usd": 19.99,
-          "region_count": 64,
+          "region_count": 63,
           "max_save_pct": 22.1,
           "default_plan_key": "ChatGPT Plus|monthly"
         },
@@ -5594,7 +5542,7 @@
           "min_monthly_usd": 454.81,
           "us_monthly_cny": 3345.16,
           "us_monthly_usd": 500.0,
-          "region_count": 53,
+          "region_count": 51,
           "max_save_pct": 9.0,
           "default_plan_key": "ChatGPT Pro 500|monthly"
         }
@@ -5686,7 +5634,7 @@
               "monthly_cny": 126.68,
               "monthly_usd": 18.94,
               "source": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684",
-              "stale": false,
+              "stale": true,
               "diff_pct": -5.3
             },
             {
@@ -6444,7 +6392,7 @@
               "monthly_cny": 120.97,
               "monthly_usd": 18.08,
               "source": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.9
             },
             {
@@ -6903,7 +6851,7 @@
               "monthly_cny": 725.62,
               "monthly_usd": 108.46,
               "source": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684",
-              "stale": false,
+              "stale": true,
               "diff_pct": -13.2
             },
             {
@@ -7531,7 +7479,7 @@
               "monthly_cny": 1451.61,
               "monthly_usd": 216.97,
               "source": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684",
-              "stale": false,
+              "stale": true,
               "diff_pct": -13.2
             },
             {
@@ -8209,8 +8157,8 @@
           "tier_badge": "入门轻享",
           "tier_desc": "轻享 AI + 400GB · 支持月付 / 年付",
           "is_popular": false,
-          "region_count": 94,
-          "cheaper_count": 8,
+          "region_count": 93,
+          "cheaper_count": 7,
           "us_cny": 33.38,
           "us_usd": 4.99,
           "us_monthly_cny": 33.38,
@@ -8261,21 +8209,8 @@
               "monthly_cny": 29.91,
               "monthly_usd": 4.47,
               "source": "https://apps.apple.com/tz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": -10.4
-            },
-            {
-              "region": "CL",
-              "region_name": "智利",
-              "amount": 4690.0,
-              "currency": "CLP",
-              "cny": 30.95,
-              "usd": 4.63,
-              "monthly_cny": 30.95,
-              "monthly_usd": 4.63,
-              "source": "https://apps.apple.com/cl/app/google-gemini/id6477489729",
-              "stale": false,
-              "diff_pct": -7.3
             },
             {
               "region": "TR",
@@ -8690,7 +8625,7 @@
               "monthly_cny": 33.38,
               "monthly_usd": 4.99,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -8924,7 +8859,7 @@
               "monthly_cny": 34.77,
               "monthly_usd": 5.2,
               "source": "https://apps.apple.com/eg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 4.2
             },
             {
@@ -9067,7 +9002,7 @@
               "monthly_cny": 35.73,
               "monthly_usd": 5.34,
               "source": "https://apps.apple.com/gr/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 7.0
             },
             {
@@ -9171,7 +9106,7 @@
               "monthly_cny": 35.94,
               "monthly_usd": 5.37,
               "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 7.7
             },
             {
@@ -9340,7 +9275,7 @@
               "monthly_cny": 39.17,
               "monthly_usd": 5.85,
               "source": "https://apps.apple.com/kz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 17.3
             },
             {
@@ -9366,7 +9301,7 @@
               "monthly_cny": 40.74,
               "monthly_usd": 6.09,
               "source": "https://apps.apple.com/xk/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": 22.0
             },
             {
@@ -9760,7 +9695,7 @@
               "monthly_cny": 27.87,
               "monthly_usd": 4.17,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -9877,7 +9812,7 @@
               "monthly_cny": 30.03,
               "monthly_usd": 4.49,
               "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -9942,7 +9877,7 @@
               "monthly_cny": 34.55,
               "monthly_usd": 5.16,
               "source": "https://apps.apple.com/xk/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": null
             }
           ]
@@ -9989,19 +9924,6 @@
               "diff_pct": null
             },
             {
-              "region": "CL",
-              "region_name": "智利",
-              "amount": 8990.0,
-              "currency": "CLP",
-              "cny": 59.32,
-              "usd": 8.87,
-              "monthly_cny": 59.32,
-              "monthly_usd": 8.87,
-              "source": "https://apps.apple.com/cl/app/google-gemini/id6477489729",
-              "stale": false,
-              "diff_pct": null
-            },
-            {
               "region": "SA",
               "region_name": "沙特阿拉伯",
               "amount": 34.99,
@@ -10037,7 +9959,7 @@
               "monthly_cny": 64.6,
               "monthly_usd": 9.66,
               "source": "https://apps.apple.com/tz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -10167,7 +10089,7 @@
               "monthly_cny": 66.84,
               "monthly_usd": 9.99,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -10232,7 +10154,7 @@
               "monthly_cny": 69.54,
               "monthly_usd": 10.39,
               "source": "https://apps.apple.com/eg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -10362,7 +10284,7 @@
               "monthly_cny": 72.65,
               "monthly_usd": 10.86,
               "source": "https://apps.apple.com/kz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -10375,6 +10297,19 @@
               "monthly_cny": 75.11,
               "monthly_usd": 11.23,
               "source": "https://apps.apple.com/bg/app/google-gemini/id6477489729",
+              "stale": false,
+              "diff_pct": null
+            },
+            {
+              "region": "CL",
+              "region_name": "智利",
+              "amount": 89900.0,
+              "currency": "CLP",
+              "cny": 593.17,
+              "usd": 88.66,
+              "monthly_cny": 593.17,
+              "monthly_usd": 88.66,
+              "source": "https://apps.apple.com/cl/app/google-gemini/id6477489729",
               "stale": false,
               "diff_pct": null
             },
@@ -10466,7 +10401,7 @@
               "monthly_cny": 708.75,
               "monthly_usd": 105.94,
               "source": "https://apps.apple.com/xk/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": null
             }
           ]
@@ -10522,7 +10457,7 @@
               "monthly_cny": 119.64,
               "monthly_usd": 17.88,
               "source": "https://apps.apple.com/tz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": -10.5
             },
             {
@@ -10990,7 +10925,7 @@
               "monthly_cny": 133.74,
               "monthly_usd": 19.99,
               "source": "https://apps.apple.com/mz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 0.0
             },
             {
@@ -11198,7 +11133,7 @@
               "monthly_cny": 136.59,
               "monthly_usd": 20.42,
               "source": "https://apps.apple.com/eg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 2.1
             },
             {
@@ -11315,7 +11250,7 @@
               "monthly_cny": 145.45,
               "monthly_usd": 21.74,
               "source": "https://apps.apple.com/kz/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 8.8
             },
             {
@@ -11354,7 +11289,7 @@
               "monthly_cny": 148.81,
               "monthly_usd": 22.24,
               "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 11.3
             },
             {
@@ -11679,7 +11614,7 @@
               "monthly_cny": 164.6,
               "monthly_usd": 24.6,
               "source": "https://apps.apple.com/gr/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 23.1
             },
             {
@@ -11705,7 +11640,7 @@
               "monthly_cny": 164.6,
               "monthly_usd": 24.6,
               "source": "https://apps.apple.com/xk/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": 23.1
             },
             {
@@ -12021,7 +11956,7 @@
               "monthly_cny": 124.43,
               "monthly_usd": 18.6,
               "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": null
             },
             {
@@ -12047,7 +11982,7 @@
               "monthly_cny": 137.22,
               "monthly_usd": 20.51,
               "source": "https://apps.apple.com/xk/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": null
             }
           ]
@@ -12064,7 +11999,7 @@
           "tier_badge": "顶配 30TB",
           "tier_desc": "旗舰算力 + 30TB 顶配档",
           "is_popular": false,
-          "region_count": 50,
+          "region_count": 51,
           "cheaper_count": 5,
           "us_cny": 1338.0,
           "us_usd": 199.99,
@@ -12471,6 +12406,19 @@
               "diff_pct": 7.6
             },
             {
+              "region": "CL",
+              "region_name": "智利",
+              "amount": 220000.0,
+              "currency": "CLP",
+              "cny": 1451.59,
+              "usd": 216.97,
+              "monthly_cny": 1451.59,
+              "monthly_usd": 216.97,
+              "source": "https://apps.apple.com/cl/app/google-gemini/id6477489729",
+              "stale": false,
+              "diff_pct": 8.5
+            },
+            {
               "region": "SG",
               "region_name": "新加坡",
               "amount": 289.98,
@@ -12480,7 +12428,7 @@
               "monthly_cny": 1493.18,
               "monthly_usd": 223.18,
               "source": "https://apps.apple.com/sg/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 11.6
             },
             {
@@ -12688,7 +12636,7 @@
               "monthly_cny": 1646.69,
               "monthly_usd": 246.13,
               "source": "https://apps.apple.com/gr/app/google-gemini/id6477489729",
-              "stale": false,
+              "stale": true,
               "diff_pct": 23.1
             },
             {
@@ -12727,7 +12675,7 @@
               "monthly_cny": 2076.28,
               "monthly_usd": 310.34,
               "source": "https://apps.apple.com/xk/app/google-gemini/id6477489729",
-              "stale": true,
+              "stale": false,
               "diff_pct": 55.2
             }
           ]
@@ -12753,7 +12701,7 @@
           "min_monthly_usd": 4.42,
           "us_monthly_cny": 33.38,
           "us_monthly_usd": 4.99,
-          "region_count": 94,
+          "region_count": 93,
           "max_save_pct": 11.3,
           "default_plan_key": "Google AI Plus (400 GB)|monthly"
         },
@@ -12814,7 +12762,7 @@
           "min_monthly_usd": 185.61,
           "us_monthly_cny": 1338.0,
           "us_monthly_usd": 199.99,
-          "region_count": 50,
+          "region_count": 51,
           "max_save_pct": 7.2,
           "default_plan_key": "Google AI Ultra (30 TB)|monthly"
         }
