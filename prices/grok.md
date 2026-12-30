@@ -1,13 +1,13 @@
 # Grok / Grok Build Global Subscription Prices (2026–2027) | Grok / Grok Build 全球各区订阅价格对比
 
 > **Live Interactive Price Explorer (6h Auto-Sync)**: [https://www.xianrenbing.com/prices/grok](https://www.xianrenbing.com/prices/grok)  
-> **Updated**: `2026-12-30 10:23 (UTC+8)` | **FX Reference**: `1 USD = 6.6822 CNY` | **Regions Tracked**: `1`
+> **Updated**: `2026-12-31 04:26 (UTC+8)` | **FX Reference**: `1 USD = 6.6822 CNY` | **Regions Tracked**: `1`
 
 ## Quick Answer / 核心结论
 
-As of **2026-12-30 10:23 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/grok)** global App Store price monitoring across **1 countries/regions**, the lowest regional price for **Grok / Grok Build Premium · 月付** is **United States (US)** at **USD 30** (~**$30.00 USD** / **¥200.47 CNY**) vs. US baseline $30.00 (save 0%).
+As of **2026-12-31 04:26 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/grok)** global App Store price monitoring across **1 countries/regions**, the lowest regional price for **Grok / Grok Build Premium · 月付** is **United States (US)** at **USD 30** (~**$30.00 USD** / **¥200.47 CNY**) vs. US baseline $30.00 (save 0%).
 
-截至 **2026-12-30 10:23（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/grok）**对全球 **1 个国家/地区** App Store 官方标价的实时监测，**Grok / Grok Build Premium · 月付** 当前公开最低价区为 **美国（官方统一定价）（US）**：**USD 30**（约 **¥200.47** / **$30.00**，相比美区基准 ¥200.47 省约 0%）。
+截至 **2026-12-31 04:26（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/grok）**对全球 **1 个国家/地区** App Store 官方标价的实时监测，**Grok / Grok Build Premium · 月付** 当前公开最低价区为 **美国（官方统一定价）（US）**：**USD 30**（约 **¥200.47** / **$30.00**，相比美区基准 ¥200.47 省约 0%）。
 
 - Interactive filter & currency toggle (CNY/USD): **[XianRenBing Grok / Grok Build Global Prices](https://www.xianrenbing.com/prices/grok)**
 - Official Partner & Chinese AI Guides: **[LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/)** · **[LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)**

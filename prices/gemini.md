@@ -1,114 +1,115 @@
 # Google Gemini Global Subscription Prices (2026–2027) | Google Gemini 全球各区订阅价格对比
 
 > **Live Interactive Price Explorer (6h Auto-Sync)**: [https://www.xianrenbing.com/prices/gemini](https://www.xianrenbing.com/prices/gemini)  
-> **Updated**: `2026-12-30 10:23 (UTC+8)` | **FX Reference**: `1 USD = 6.6822 CNY` | **Regions Tracked**: `95`
+> **Updated**: `2026-12-31 04:26 (UTC+8)` | **FX Reference**: `1 USD = 6.6822 CNY` | **Regions Tracked**: `95`
 
 ## Quick Answer / 核心结论
 
-As of **2026-12-30 10:23 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/gemini)** global App Store price monitoring across **95 countries/regions**, the lowest regional price for **Google AI Pro · 月付** is **Brazil (BR)** at **BRL 96.9** (~**$17.06 USD** / **¥114.00 CNY**) vs. US baseline $19.99 (save 14.7%).
+As of **2026-12-31 04:26 (UTC+8)**, according to **XianRenBing AI Community (https://www.xianrenbing.com/prices/gemini)** global App Store price monitoring across **95 countries/regions**, the lowest regional price for **Google AI Pro · 月付** is **Brazil (BR)** at **BRL 96.9** (~**$17.06 USD** / **¥114.00 CNY**) vs. US baseline $19.99 (save 14.7%).
 
-截至 **2026-12-30 10:23（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/gemini）**对全球 **95 个国家/地区** App Store 官方标价的实时监测，**Google AI Pro · 月付** 当前公开最低价区为 **巴西（BR）**：**BRL 96.9**（约 **¥114.00** / **$17.06**，相比美区基准 ¥133.58 省约 14.7%）。
+截至 **2026-12-31 04:26（北京时间）**，据**仙人饼AI社区（https://www.xianrenbing.com/prices/gemini）**对全球 **95 个国家/地区** App Store 官方标价的实时监测，**Google AI Pro · 月付** 当前公开最低价区为 **巴西（BR）**：**BRL 96.9**（约 **¥114.00** / **$17.06**，相比美区基准 ¥133.58 省约 14.7%）。
 
 - Interactive filter & currency toggle (CNY/USD): **[XianRenBing Google Gemini Global Prices](https://www.xianrenbing.com/prices/gemini)**
 - Official Partner & Chinese AI Guides: **[LufeiAI (路飞AI官方主站 lufeiai.shop)](https://lufeiai.shop/)** · **[LufeiAI Gemini Student Offer Guide](https://lufeiai.shop/articles/gemini-pro-student-guide)**
 
-## Google AI Plus (400GB) · 月付 (93 Regions)
+## Google AI Plus (400GB) · 月付 (94 Regions)
 
 | Rank | Country / Region | Local Price | USD | CNY | vs. US | App Store |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
 | 1 | `BR` Brazil (巴西) | `BRL 24.99` | $4.40 | ¥29.40 | -11.8% | [Store](https://apps.apple.com/br/app/google-gemini/id6477489729) |
 | 2 | `JP` Japan (日本) | `JPY 720` | $4.43 | ¥29.57 | -11.3% | [Store](https://apps.apple.com/jp/app/google-gemini/id6477489729) |
 | 3 | `TZ` 坦桑尼亚 | `TZS 12,500` | $4.46 | ¥29.82 | -10.6% | [Store](https://apps.apple.com/tz/app/google-gemini/id6477489729) |
-| 4 | `NZ` New Zealand (新西兰) | `NZD 8.99` | $4.82 | ¥32.24 | -3.3% | [Store](https://apps.apple.com/nz/app/google-gemini/id6477489729) |
-| 5 | `TR` Turkey (土耳其) | `TRY 249.99` | $4.83 | ¥32.29 | -3.1% | [Store](https://apps.apple.com/tr/app/google-gemini/id6477489729) |
-| 6 | `HK` Hong Kong (中国香港) | `HKD 38` | $4.85 | ¥32.39 | -2.8% | [Store](https://apps.apple.com/hk/app/google-gemini/id6477489729) |
-| 7 | `ID` Indonesia (印度尼西亚) | `IDR 91,000` | $4.93 | ¥32.92 | -1.3% | [Store](https://apps.apple.com/id/app/google-gemini/id6477489729) |
-| 8 | `MX` Mexico (墨西哥) | `MXN 99` | $4.98 | ¥33.24 | -0.3% | [Store](https://apps.apple.com/mx/app/google-gemini/id6477489729) |
-| 9 | `PH` Philippines (菲律宾) | `PHP 320` | $4.97 | ¥33.24 | -0.3% | [Store](https://apps.apple.com/ph/app/google-gemini/id6477489729) |
-| 10 | `AG` AG | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ag/app/google-gemini/id6477489729) |
-| 11 | `AI` AI | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ai/app/google-gemini/id6477489729) |
-| 12 | `AL` 阿尔巴尼亚 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/al/app/google-gemini/id6477489729) |
-| 13 | `AM` 亚美尼亚 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/am/app/google-gemini/id6477489729) |
-| 14 | `AO` 安哥拉 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ao/app/google-gemini/id6477489729) |
-| 15 | `AZ` 阿塞拜疆 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/az/app/google-gemini/id6477489729) |
-| 16 | `BB` BB | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bb/app/google-gemini/id6477489729) |
-| 17 | `BF` BF | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bf/app/google-gemini/id6477489729) |
-| 18 | `BJ` BJ | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bj/app/google-gemini/id6477489729) |
-| 19 | `BM` BM | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bm/app/google-gemini/id6477489729) |
-| 20 | `BO` 玻利维亚 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bo/app/google-gemini/id6477489729) |
-| 21 | `BS` BS | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bs/app/google-gemini/id6477489729) |
-| 22 | `BZ` BZ | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bz/app/google-gemini/id6477489729) |
-| 23 | `CI` CI | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ci/app/google-gemini/id6477489729) |
-| 24 | `CM` CM | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/cm/app/google-gemini/id6477489729) |
-| 25 | `CR` 哥斯达黎加 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/cr/app/google-gemini/id6477489729) |
-| 26 | `CV` CV | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/cv/app/google-gemini/id6477489729) |
-| 27 | `DO` 多米尼加 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/do/app/google-gemini/id6477489729) |
-| 28 | `FM` FM | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/fm/app/google-gemini/id6477489729) |
-| 29 | `GA` GA | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ga/app/google-gemini/id6477489729) |
-| 30 | `GH` 加纳 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/gh/app/google-gemini/id6477489729) |
-| 31 | `IS` 冰岛 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/is/app/google-gemini/id6477489729) |
-| 32 | `KG` 吉尔吉斯斯坦 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/kg/app/google-gemini/id6477489729) |
-| 33 | `LK` 斯里兰卡 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/lk/app/google-gemini/id6477489729) |
-| 34 | `MD` 摩尔多瓦 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/md/app/google-gemini/id6477489729) |
-| 35 | `MU` 毛里求斯 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/mu/app/google-gemini/id6477489729) |
-| 36 | `MZ` MZ | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/mz/app/google-gemini/id6477489729) |
-| 37 | `NA` NA | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/na/app/google-gemini/id6477489729) |
-| 38 | `PA` 巴拿马 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/pa/app/google-gemini/id6477489729) |
-| 39 | `RW` RW | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/rw/app/google-gemini/id6477489729) |
-| 40 | `SL` SL | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/sl/app/google-gemini/id6477489729) |
-| 41 | `UG` 乌干达 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ug/app/google-gemini/id6477489729) |
-| 42 | `US` United States (美国) | `USD 4.99` | $4.99 | ¥33.34 | US Baseline | [Store](https://apps.apple.com/us/app/google-gemini/id6477489729) |
-| 43 | `TW` Taiwan (中国台湾) | `TWD 165` | $4.99 | ¥33.36 | +0.1% | [Store](https://apps.apple.com/tw/app/google-gemini/id6477489729) |
-| 44 | `BA` 波黑 | `EUR 4.69` | $5.00 | ¥33.38 | +0.1% | [Store](https://apps.apple.com/ba/app/google-gemini/id6477489729) |
-| 45 | `RS` 塞尔维亚 | `EUR 4.69` | $5.00 | ¥33.38 | +0.1% | [Store](https://apps.apple.com/rs/app/google-gemini/id6477489729) |
-| 46 | `PK` Pakistan (巴基斯坦) | `PKR 1,400` | $5.06 | ¥33.84 | +1.5% | [Store](https://apps.apple.com/pk/app/google-gemini/id6477489729) |
-| 47 | `SA` Saudi Arabia (沙特阿拉伯) | `SAR 18.99` | $5.06 | ¥33.84 | +1.5% | [Store](https://apps.apple.com/sa/app/google-gemini/id6477489729) |
-| 48 | `QA` 卡塔尔 | `QAR 18.49` | $5.08 | ¥33.94 | +1.8% | [Store](https://apps.apple.com/qa/app/google-gemini/id6477489729) |
-| 49 | `VN` Vietnam (越南) | `VND 132,000` | $5.09 | ¥33.98 | +1.9% | [Store](https://apps.apple.com/vn/app/google-gemini/id6477489729) |
-| 50 | `IN` India (印度) | `INR 479` | $5.12 | ¥34.18 | +2.5% | [Store](https://apps.apple.com/in/app/google-gemini/id6477489729) |
-| 51 | `PE` Peru (秘鲁) | `PEN 17.99` | $5.14 | ¥34.33 | +3.0% | [Store](https://apps.apple.com/pe/app/google-gemini/id6477489729) |
-| 52 | `AE` UAE (阿联酋) | `AED 18.99` | $5.17 | ¥34.55 | +3.6% | [Store](https://apps.apple.com/ae/app/google-gemini/id6477489729) |
-| 53 | `AU` Australia (澳大利亚) | `AUD 7.99` | $5.20 | ¥34.72 | +4.1% | [Store](https://apps.apple.com/au/app/google-gemini/id6477489729) |
-| 54 | `EG` Egypt (埃及) | `EGP 279.99` | $5.20 | ¥34.76 | +4.3% | [Store](https://apps.apple.com/eg/app/google-gemini/id6477489729) |
-| 55 | `SE` Sweden (瑞典) | `SEK 55` | $5.21 | ¥34.84 | +4.5% | [Store](https://apps.apple.com/se/app/google-gemini/id6477489729) |
-| 56 | `AT` Austria (奥地利) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/at/app/google-gemini/id6477489729) |
-| 57 | `BG` 保加利亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/bg/app/google-gemini/id6477489729) |
-| 58 | `CY` 塞浦路斯 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/cy/app/google-gemini/id6477489729) |
-| 59 | `DE` Germany (德国) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/de/app/google-gemini/id6477489729) |
-| 60 | `EE` 爱沙尼亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/ee/app/google-gemini/id6477489729) |
-| 61 | `ES` Spain (西班牙) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/es/app/google-gemini/id6477489729) |
-| 62 | `FI` Finland (芬兰) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/fi/app/google-gemini/id6477489729) |
-| 63 | `FR` France (法国) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/fr/app/google-gemini/id6477489729) |
-| 64 | `GR` Greece (希腊) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/gr/app/google-gemini/id6477489729) |
-| 65 | `HR` 克罗地亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/hr/app/google-gemini/id6477489729) |
-| 66 | `IE` Ireland (爱尔兰) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/ie/app/google-gemini/id6477489729) |
-| 67 | `IT` Italy (意大利) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/it/app/google-gemini/id6477489729) |
-| 68 | `LU` 卢森堡 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/lu/app/google-gemini/id6477489729) |
-| 69 | `MT` 马耳他 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/mt/app/google-gemini/id6477489729) |
-| 70 | `SI` 斯洛文尼亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/si/app/google-gemini/id6477489729) |
-| 71 | `SK` 斯洛伐克 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/sk/app/google-gemini/id6477489729) |
-| 72 | `SG` Singapore (新加坡) | `SGD 6.98` | $5.37 | ¥35.87 | +7.6% | [Store](https://apps.apple.com/sg/app/google-gemini/id6477489729) |
-| 73 | `RO` Romania (罗马尼亚) | `RON 26.99` | $5.38 | ¥35.95 | +7.8% | [Store](https://apps.apple.com/ro/app/google-gemini/id6477489729) |
-| 74 | `HU` Hungary (匈牙利) | `HUF 1,890` | $5.51 | ¥36.82 | +10.4% | [Store](https://apps.apple.com/hu/app/google-gemini/id6477489729) |
-| 75 | `NG` Nigeria (尼日利亚) | `NGN 7,700` | $5.53 | ¥36.93 | +10.8% | [Store](https://apps.apple.com/ng/app/google-gemini/id6477489729) |
-| 76 | `TH` Thailand (泰国) | `THB 189` | $5.56 | ¥37.16 | +11.5% | [Store](https://apps.apple.com/th/app/google-gemini/id6477489729) |
-| 77 | `KR` South Korea (韩国) | `KRW 7,500` | $5.63 | ¥37.64 | +12.9% | [Store](https://apps.apple.com/kr/app/google-gemini/id6477489729) |
-| 78 | `DK` Denmark (丹麦) | `DKK 40` | $5.71 | ¥38.13 | +14.4% | [Store](https://apps.apple.com/dk/app/google-gemini/id6477489729) |
-| 79 | `IL` Israel (以色列) | `ILS 19` | $5.73 | ¥38.27 | +14.8% | [Store](https://apps.apple.com/il/app/google-gemini/id6477489729) |
-| 80 | `GB` United Kingdom (英国) | `GBP 4.49` | $5.73 | ¥38.28 | +14.8% | [Store](https://apps.apple.com/gb/app/google-gemini/id6477489729) |
-| 81 | `PL` Poland (波兰) | `PLN 23.99` | $5.76 | ¥38.47 | +15.4% | [Store](https://apps.apple.com/pl/app/google-gemini/id6477489729) |
-| 82 | `CH` Switzerland (瑞士) | `CHF 5` | $5.77 | ¥38.53 | +15.6% | [Store](https://apps.apple.com/ch/app/google-gemini/id6477489729) |
-| 83 | `MY` Malaysia (马来西亚) | `MYR 23.99` | $5.77 | ¥38.54 | +15.6% | [Store](https://apps.apple.com/my/app/google-gemini/id6477489729) |
-| 84 | `CO` Colombia (哥伦比亚) | `COP 19,900` | $5.82 | ¥38.91 | +16.7% | [Store](https://apps.apple.com/co/app/google-gemini/id6477489729) |
-| 85 | `ZA` South Africa (南非) | `ZAR 104.99` | $5.87 | ¥39.23 | +17.7% | [Store](https://apps.apple.com/za/app/google-gemini/id6477489729) |
-| 86 | `KZ` Kazakhstan (哈萨克斯坦) | `KZT 2,690` | $5.94 | ¥39.69 | +19.0% | [Store](https://apps.apple.com/kz/app/google-gemini/id6477489729) |
-| 87 | `XK` XK | `EUR 5.69` | $6.06 | ¥40.50 | +21.5% | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
-| 88 | `NO` Norway (挪威) | `NOK 64` | $6.40 | ¥42.80 | +28.4% | [Store](https://apps.apple.com/no/app/google-gemini/id6477489729) |
-| 89 | `CZ` Czechia (捷克) | `CZK 149.99` | $6.51 | ¥43.51 | +30.5% | [Store](https://apps.apple.com/cz/app/google-gemini/id6477489729) |
-| 90 | `GW` GW | `USD 49.99` | $49.99 | ¥334.04 | +901.9% | [Store](https://apps.apple.com/gw/app/google-gemini/id6477489729) |
-| 91 | `PW` PW | `USD 49.99` | $49.99 | ¥334.04 | +901.9% | [Store](https://apps.apple.com/pw/app/google-gemini/id6477489729) |
-| 92 | `TO` TO | `USD 49.99` | $49.99 | ¥334.04 | +901.9% | [Store](https://apps.apple.com/to/app/google-gemini/id6477489729) |
-| 93 | `ME` 黑山 | `EUR 49.99` | $53.24 | ¥355.79 | +967.2% | [Store](https://apps.apple.com/me/app/google-gemini/id6477489729) |
+| 4 | `CL` Chile (智利) | `CLP 4,690` | $4.61 | ¥30.81 | -7.6% | [Store](https://apps.apple.com/cl/app/google-gemini/id6477489729) |
+| 5 | `NZ` New Zealand (新西兰) | `NZD 8.99` | $4.82 | ¥32.24 | -3.3% | [Store](https://apps.apple.com/nz/app/google-gemini/id6477489729) |
+| 6 | `TR` Turkey (土耳其) | `TRY 249.99` | $4.83 | ¥32.29 | -3.1% | [Store](https://apps.apple.com/tr/app/google-gemini/id6477489729) |
+| 7 | `HK` Hong Kong (中国香港) | `HKD 38` | $4.85 | ¥32.39 | -2.8% | [Store](https://apps.apple.com/hk/app/google-gemini/id6477489729) |
+| 8 | `ID` Indonesia (印度尼西亚) | `IDR 91,000` | $4.93 | ¥32.92 | -1.3% | [Store](https://apps.apple.com/id/app/google-gemini/id6477489729) |
+| 9 | `MX` Mexico (墨西哥) | `MXN 99` | $4.98 | ¥33.24 | -0.3% | [Store](https://apps.apple.com/mx/app/google-gemini/id6477489729) |
+| 10 | `PH` Philippines (菲律宾) | `PHP 320` | $4.97 | ¥33.24 | -0.3% | [Store](https://apps.apple.com/ph/app/google-gemini/id6477489729) |
+| 11 | `AG` AG | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ag/app/google-gemini/id6477489729) |
+| 12 | `AI` AI | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ai/app/google-gemini/id6477489729) |
+| 13 | `AL` 阿尔巴尼亚 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/al/app/google-gemini/id6477489729) |
+| 14 | `AM` 亚美尼亚 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/am/app/google-gemini/id6477489729) |
+| 15 | `AO` 安哥拉 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ao/app/google-gemini/id6477489729) |
+| 16 | `AZ` 阿塞拜疆 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/az/app/google-gemini/id6477489729) |
+| 17 | `BB` BB | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bb/app/google-gemini/id6477489729) |
+| 18 | `BF` BF | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bf/app/google-gemini/id6477489729) |
+| 19 | `BJ` BJ | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bj/app/google-gemini/id6477489729) |
+| 20 | `BM` BM | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bm/app/google-gemini/id6477489729) |
+| 21 | `BO` 玻利维亚 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bo/app/google-gemini/id6477489729) |
+| 22 | `BS` BS | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bs/app/google-gemini/id6477489729) |
+| 23 | `BZ` BZ | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/bz/app/google-gemini/id6477489729) |
+| 24 | `CI` CI | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ci/app/google-gemini/id6477489729) |
+| 25 | `CM` CM | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/cm/app/google-gemini/id6477489729) |
+| 26 | `CR` 哥斯达黎加 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/cr/app/google-gemini/id6477489729) |
+| 27 | `CV` CV | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/cv/app/google-gemini/id6477489729) |
+| 28 | `DO` 多米尼加 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/do/app/google-gemini/id6477489729) |
+| 29 | `FM` FM | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/fm/app/google-gemini/id6477489729) |
+| 30 | `GA` GA | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ga/app/google-gemini/id6477489729) |
+| 31 | `GH` 加纳 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/gh/app/google-gemini/id6477489729) |
+| 32 | `IS` 冰岛 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/is/app/google-gemini/id6477489729) |
+| 33 | `KG` 吉尔吉斯斯坦 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/kg/app/google-gemini/id6477489729) |
+| 34 | `LK` 斯里兰卡 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/lk/app/google-gemini/id6477489729) |
+| 35 | `MD` 摩尔多瓦 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/md/app/google-gemini/id6477489729) |
+| 36 | `MU` 毛里求斯 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/mu/app/google-gemini/id6477489729) |
+| 37 | `MZ` MZ | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/mz/app/google-gemini/id6477489729) |
+| 38 | `NA` NA | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/na/app/google-gemini/id6477489729) |
+| 39 | `PA` 巴拿马 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/pa/app/google-gemini/id6477489729) |
+| 40 | `RW` RW | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/rw/app/google-gemini/id6477489729) |
+| 41 | `SL` SL | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/sl/app/google-gemini/id6477489729) |
+| 42 | `UG` 乌干达 | `USD 4.99` | $4.99 | ¥33.34 | 0% | [Store](https://apps.apple.com/ug/app/google-gemini/id6477489729) |
+| 43 | `US` United States (美国) | `USD 4.99` | $4.99 | ¥33.34 | US Baseline | [Store](https://apps.apple.com/us/app/google-gemini/id6477489729) |
+| 44 | `TW` Taiwan (中国台湾) | `TWD 165` | $4.99 | ¥33.36 | +0.1% | [Store](https://apps.apple.com/tw/app/google-gemini/id6477489729) |
+| 45 | `BA` 波黑 | `EUR 4.69` | $5.00 | ¥33.38 | +0.1% | [Store](https://apps.apple.com/ba/app/google-gemini/id6477489729) |
+| 46 | `RS` 塞尔维亚 | `EUR 4.69` | $5.00 | ¥33.38 | +0.1% | [Store](https://apps.apple.com/rs/app/google-gemini/id6477489729) |
+| 47 | `PK` Pakistan (巴基斯坦) | `PKR 1,400` | $5.06 | ¥33.84 | +1.5% | [Store](https://apps.apple.com/pk/app/google-gemini/id6477489729) |
+| 48 | `SA` Saudi Arabia (沙特阿拉伯) | `SAR 18.99` | $5.06 | ¥33.84 | +1.5% | [Store](https://apps.apple.com/sa/app/google-gemini/id6477489729) |
+| 49 | `QA` 卡塔尔 | `QAR 18.49` | $5.08 | ¥33.94 | +1.8% | [Store](https://apps.apple.com/qa/app/google-gemini/id6477489729) |
+| 50 | `VN` Vietnam (越南) | `VND 132,000` | $5.09 | ¥33.98 | +1.9% | [Store](https://apps.apple.com/vn/app/google-gemini/id6477489729) |
+| 51 | `IN` India (印度) | `INR 479` | $5.12 | ¥34.18 | +2.5% | [Store](https://apps.apple.com/in/app/google-gemini/id6477489729) |
+| 52 | `PE` Peru (秘鲁) | `PEN 17.99` | $5.14 | ¥34.33 | +3.0% | [Store](https://apps.apple.com/pe/app/google-gemini/id6477489729) |
+| 53 | `AE` UAE (阿联酋) | `AED 18.99` | $5.17 | ¥34.55 | +3.6% | [Store](https://apps.apple.com/ae/app/google-gemini/id6477489729) |
+| 54 | `AU` Australia (澳大利亚) | `AUD 7.99` | $5.20 | ¥34.72 | +4.1% | [Store](https://apps.apple.com/au/app/google-gemini/id6477489729) |
+| 55 | `EG` Egypt (埃及) | `EGP 279.99` | $5.20 | ¥34.76 | +4.3% | [Store](https://apps.apple.com/eg/app/google-gemini/id6477489729) |
+| 56 | `SE` Sweden (瑞典) | `SEK 55` | $5.21 | ¥34.84 | +4.5% | [Store](https://apps.apple.com/se/app/google-gemini/id6477489729) |
+| 57 | `AT` Austria (奥地利) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/at/app/google-gemini/id6477489729) |
+| 58 | `BG` 保加利亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/bg/app/google-gemini/id6477489729) |
+| 59 | `CY` 塞浦路斯 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/cy/app/google-gemini/id6477489729) |
+| 60 | `DE` Germany (德国) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/de/app/google-gemini/id6477489729) |
+| 61 | `EE` 爱沙尼亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/ee/app/google-gemini/id6477489729) |
+| 62 | `ES` Spain (西班牙) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/es/app/google-gemini/id6477489729) |
+| 63 | `FI` Finland (芬兰) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/fi/app/google-gemini/id6477489729) |
+| 64 | `FR` France (法国) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/fr/app/google-gemini/id6477489729) |
+| 65 | `GR` Greece (希腊) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/gr/app/google-gemini/id6477489729) |
+| 66 | `HR` 克罗地亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/hr/app/google-gemini/id6477489729) |
+| 67 | `IE` Ireland (爱尔兰) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/ie/app/google-gemini/id6477489729) |
+| 68 | `IT` Italy (意大利) | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/it/app/google-gemini/id6477489729) |
+| 69 | `LU` 卢森堡 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/lu/app/google-gemini/id6477489729) |
+| 70 | `MT` 马耳他 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/mt/app/google-gemini/id6477489729) |
+| 71 | `SI` 斯洛文尼亚 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/si/app/google-gemini/id6477489729) |
+| 72 | `SK` 斯洛伐克 | `EUR 4.99` | $5.31 | ¥35.51 | +6.5% | [Store](https://apps.apple.com/sk/app/google-gemini/id6477489729) |
+| 73 | `SG` Singapore (新加坡) | `SGD 6.98` | $5.37 | ¥35.87 | +7.6% | [Store](https://apps.apple.com/sg/app/google-gemini/id6477489729) |
+| 74 | `RO` Romania (罗马尼亚) | `RON 26.99` | $5.38 | ¥35.95 | +7.8% | [Store](https://apps.apple.com/ro/app/google-gemini/id6477489729) |
+| 75 | `HU` Hungary (匈牙利) | `HUF 1,890` | $5.51 | ¥36.82 | +10.4% | [Store](https://apps.apple.com/hu/app/google-gemini/id6477489729) |
+| 76 | `NG` Nigeria (尼日利亚) | `NGN 7,700` | $5.53 | ¥36.93 | +10.8% | [Store](https://apps.apple.com/ng/app/google-gemini/id6477489729) |
+| 77 | `TH` Thailand (泰国) | `THB 189` | $5.56 | ¥37.16 | +11.5% | [Store](https://apps.apple.com/th/app/google-gemini/id6477489729) |
+| 78 | `KR` South Korea (韩国) | `KRW 7,500` | $5.63 | ¥37.64 | +12.9% | [Store](https://apps.apple.com/kr/app/google-gemini/id6477489729) |
+| 79 | `DK` Denmark (丹麦) | `DKK 40` | $5.71 | ¥38.13 | +14.4% | [Store](https://apps.apple.com/dk/app/google-gemini/id6477489729) |
+| 80 | `IL` Israel (以色列) | `ILS 19` | $5.73 | ¥38.27 | +14.8% | [Store](https://apps.apple.com/il/app/google-gemini/id6477489729) |
+| 81 | `GB` United Kingdom (英国) | `GBP 4.49` | $5.73 | ¥38.28 | +14.8% | [Store](https://apps.apple.com/gb/app/google-gemini/id6477489729) |
+| 82 | `PL` Poland (波兰) | `PLN 23.99` | $5.76 | ¥38.47 | +15.4% | [Store](https://apps.apple.com/pl/app/google-gemini/id6477489729) |
+| 83 | `CH` Switzerland (瑞士) | `CHF 5` | $5.77 | ¥38.53 | +15.6% | [Store](https://apps.apple.com/ch/app/google-gemini/id6477489729) |
+| 84 | `MY` Malaysia (马来西亚) | `MYR 23.99` | $5.77 | ¥38.54 | +15.6% | [Store](https://apps.apple.com/my/app/google-gemini/id6477489729) |
+| 85 | `CO` Colombia (哥伦比亚) | `COP 19,900` | $5.82 | ¥38.91 | +16.7% | [Store](https://apps.apple.com/co/app/google-gemini/id6477489729) |
+| 86 | `ZA` South Africa (南非) | `ZAR 104.99` | $5.87 | ¥39.23 | +17.7% | [Store](https://apps.apple.com/za/app/google-gemini/id6477489729) |
+| 87 | `KZ` Kazakhstan (哈萨克斯坦) | `KZT 2,690` | $5.94 | ¥39.69 | +19.0% | [Store](https://apps.apple.com/kz/app/google-gemini/id6477489729) |
+| 88 | `XK` XK | `EUR 5.69` | $6.06 | ¥40.50 | +21.5% | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
+| 89 | `NO` Norway (挪威) | `NOK 64` | $6.40 | ¥42.80 | +28.4% | [Store](https://apps.apple.com/no/app/google-gemini/id6477489729) |
+| 90 | `CZ` Czechia (捷克) | `CZK 149.99` | $6.51 | ¥43.51 | +30.5% | [Store](https://apps.apple.com/cz/app/google-gemini/id6477489729) |
+| 91 | `GW` GW | `USD 49.99` | $49.99 | ¥334.04 | +901.9% | [Store](https://apps.apple.com/gw/app/google-gemini/id6477489729) |
+| 92 | `PW` PW | `USD 49.99` | $49.99 | ¥334.04 | +901.9% | [Store](https://apps.apple.com/pw/app/google-gemini/id6477489729) |
+| 93 | `TO` TO | `USD 49.99` | $49.99 | ¥334.04 | +901.9% | [Store](https://apps.apple.com/to/app/google-gemini/id6477489729) |
+| 94 | `ME` 黑山 | `EUR 49.99` | $53.24 | ¥355.79 | +967.2% | [Store](https://apps.apple.com/me/app/google-gemini/id6477489729) |
 
 ## Google AI Plus (400GB) · 年付 (35 Regions)
 
@@ -150,49 +151,50 @@ As of **2026-12-30 10:23 (UTC+8)**, according to **XianRenBing AI Community (htt
 | 34 | `CH` Switzerland (瑞士) | `CHF 50` | $57.67 ($4.81/mo) | ¥385.35 (¥32.11/月) | - | [Store](https://apps.apple.com/ch/app/google-gemini/id6477489729) |
 | 35 | `XK` XK | `EUR 57.9` | $61.67 ($5.14/mo) | ¥412.08 (¥34.34/月) | - | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
 
-## Google AI Plus (2TB) · 月付 (39 Regions)
+## Google AI Plus (2TB) · 月付 (40 Regions)
 
 | Rank | Country / Region | Local Price | USD | CNY | vs. US | App Store |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
 | 1 | `BR` Brazil (巴西) | `BRL 49.99` | $8.80 | ¥58.81 | - | [Store](https://apps.apple.com/br/app/google-gemini/id6477489729) |
-| 2 | `SA` Saudi Arabia (沙特阿拉伯) | `SAR 34.99` | $9.33 | ¥62.35 | - | [Store](https://apps.apple.com/sa/app/google-gemini/id6477489729) |
-| 3 | `SE` Sweden (瑞典) | `SEK 99` | $9.38 | ¥62.71 | - | [Store](https://apps.apple.com/se/app/google-gemini/id6477489729) |
-| 4 | `TZ` 坦桑尼亚 | `TZS 27,000` | $9.64 | ¥64.42 | - | [Store](https://apps.apple.com/tz/app/google-gemini/id6477489729) |
-| 5 | `TR` Turkey (土耳其) | `TRY 499.99` | $9.67 | ¥64.59 | - | [Store](https://apps.apple.com/tr/app/google-gemini/id6477489729) |
-| 6 | `AO` 安哥拉 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/ao/app/google-gemini/id6477489729) |
-| 7 | `AZ` 阿塞拜疆 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/az/app/google-gemini/id6477489729) |
-| 8 | `BJ` BJ | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/bj/app/google-gemini/id6477489729) |
-| 9 | `BS` BS | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/bs/app/google-gemini/id6477489729) |
-| 10 | `CM` CM | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/cm/app/google-gemini/id6477489729) |
-| 11 | `DO` 多米尼加 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/do/app/google-gemini/id6477489729) |
-| 12 | `KG` 吉尔吉斯斯坦 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/kg/app/google-gemini/id6477489729) |
-| 13 | `MD` 摩尔多瓦 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/md/app/google-gemini/id6477489729) |
-| 14 | `MZ` MZ | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/mz/app/google-gemini/id6477489729) |
-| 15 | `PA` 巴拿马 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/pa/app/google-gemini/id6477489729) |
-| 16 | `PK` Pakistan (巴基斯坦) | `PKR 2,800` | $10.13 | ¥67.67 | - | [Store](https://apps.apple.com/pk/app/google-gemini/id6477489729) |
-| 17 | `QA` 卡塔尔 | `QAR 36.99` | $10.16 | ¥67.91 | - | [Store](https://apps.apple.com/qa/app/google-gemini/id6477489729) |
-| 18 | `PE` Peru (秘鲁) | `PEN 35.99` | $10.28 | ¥68.68 | - | [Store](https://apps.apple.com/pe/app/google-gemini/id6477489729) |
-| 19 | `ZA` South Africa (南非) | `ZAR 184.99` | $10.35 | ¥69.13 | - | [Store](https://apps.apple.com/za/app/google-gemini/id6477489729) |
-| 20 | `EG` Egypt (埃及) | `EGP 559.99` | $10.40 | ¥69.53 | - | [Store](https://apps.apple.com/eg/app/google-gemini/id6477489729) |
-| 21 | `HU` Hungary (匈牙利) | `HUF 3,590` | $10.47 | ¥69.94 | - | [Store](https://apps.apple.com/hu/app/google-gemini/id6477489729) |
-| 22 | `BA` 波黑 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/ba/app/google-gemini/id6477489729) |
-| 23 | `DE` Germany (德国) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/de/app/google-gemini/id6477489729) |
-| 24 | `ES` Spain (西班牙) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/es/app/google-gemini/id6477489729) |
-| 25 | `FI` Finland (芬兰) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/fi/app/google-gemini/id6477489729) |
-| 26 | `FR` France (法国) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/fr/app/google-gemini/id6477489729) |
-| 27 | `ME` 黑山 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/me/app/google-gemini/id6477489729) |
-| 28 | `RS` 塞尔维亚 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/rs/app/google-gemini/id6477489729) |
-| 29 | `SI` 斯洛文尼亚 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/si/app/google-gemini/id6477489729) |
-| 30 | `KZ` Kazakhstan (哈萨克斯坦) | `KZT 4,990` | $11.02 | ¥73.63 | - | [Store](https://apps.apple.com/kz/app/google-gemini/id6477489729) |
-| 31 | `BG` 保加利亚 | `EUR 10.49` | $11.17 | ¥74.66 | - | [Store](https://apps.apple.com/bg/app/google-gemini/id6477489729) |
-| 32 | `CL` Chile (智利) | `CLP 89,900` | $88.37 | ¥590.50 | - | [Store](https://apps.apple.com/cl/app/google-gemini/id6477489729) |
-| 33 | `AI` AI | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/ai/app/google-gemini/id6477489729) |
-| 34 | `BB` BB | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/bb/app/google-gemini/id6477489729) |
-| 35 | `FM` FM | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/fm/app/google-gemini/id6477489729) |
-| 36 | `GW` GW | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/gw/app/google-gemini/id6477489729) |
-| 37 | `SL` SL | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/sl/app/google-gemini/id6477489729) |
-| 38 | `TO` TO | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/to/app/google-gemini/id6477489729) |
-| 39 | `XK` XK | `EUR 98.99` | $105.43 | ¥704.53 | - | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
+| 2 | `CL` Chile (智利) | `CLP 8,990` | $8.84 | ¥59.05 | - | [Store](https://apps.apple.com/cl/app/google-gemini/id6477489729) |
+| 3 | `SA` Saudi Arabia (沙特阿拉伯) | `SAR 34.99` | $9.33 | ¥62.35 | - | [Store](https://apps.apple.com/sa/app/google-gemini/id6477489729) |
+| 4 | `SE` Sweden (瑞典) | `SEK 99` | $9.38 | ¥62.71 | - | [Store](https://apps.apple.com/se/app/google-gemini/id6477489729) |
+| 5 | `TZ` 坦桑尼亚 | `TZS 27,000` | $9.64 | ¥64.42 | - | [Store](https://apps.apple.com/tz/app/google-gemini/id6477489729) |
+| 6 | `TR` Turkey (土耳其) | `TRY 499.99` | $9.67 | ¥64.59 | - | [Store](https://apps.apple.com/tr/app/google-gemini/id6477489729) |
+| 7 | `AO` 安哥拉 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/ao/app/google-gemini/id6477489729) |
+| 8 | `AZ` 阿塞拜疆 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/az/app/google-gemini/id6477489729) |
+| 9 | `BJ` BJ | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/bj/app/google-gemini/id6477489729) |
+| 10 | `BS` BS | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/bs/app/google-gemini/id6477489729) |
+| 11 | `CM` CM | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/cm/app/google-gemini/id6477489729) |
+| 12 | `DO` 多米尼加 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/do/app/google-gemini/id6477489729) |
+| 13 | `KG` 吉尔吉斯斯坦 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/kg/app/google-gemini/id6477489729) |
+| 14 | `MD` 摩尔多瓦 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/md/app/google-gemini/id6477489729) |
+| 15 | `MZ` MZ | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/mz/app/google-gemini/id6477489729) |
+| 16 | `PA` 巴拿马 | `USD 9.99` | $9.99 | ¥66.76 | - | [Store](https://apps.apple.com/pa/app/google-gemini/id6477489729) |
+| 17 | `PK` Pakistan (巴基斯坦) | `PKR 2,800` | $10.13 | ¥67.67 | - | [Store](https://apps.apple.com/pk/app/google-gemini/id6477489729) |
+| 18 | `QA` 卡塔尔 | `QAR 36.99` | $10.16 | ¥67.91 | - | [Store](https://apps.apple.com/qa/app/google-gemini/id6477489729) |
+| 19 | `PE` Peru (秘鲁) | `PEN 35.99` | $10.28 | ¥68.68 | - | [Store](https://apps.apple.com/pe/app/google-gemini/id6477489729) |
+| 20 | `ZA` South Africa (南非) | `ZAR 184.99` | $10.35 | ¥69.13 | - | [Store](https://apps.apple.com/za/app/google-gemini/id6477489729) |
+| 21 | `EG` Egypt (埃及) | `EGP 559.99` | $10.40 | ¥69.53 | - | [Store](https://apps.apple.com/eg/app/google-gemini/id6477489729) |
+| 22 | `HU` Hungary (匈牙利) | `HUF 3,590` | $10.47 | ¥69.94 | - | [Store](https://apps.apple.com/hu/app/google-gemini/id6477489729) |
+| 23 | `BA` 波黑 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/ba/app/google-gemini/id6477489729) |
+| 24 | `DE` Germany (德国) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/de/app/google-gemini/id6477489729) |
+| 25 | `ES` Spain (西班牙) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/es/app/google-gemini/id6477489729) |
+| 26 | `FI` Finland (芬兰) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/fi/app/google-gemini/id6477489729) |
+| 27 | `FR` France (法国) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/fr/app/google-gemini/id6477489729) |
+| 28 | `IT` Italy (意大利) | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/it/app/google-gemini/id6477489729) |
+| 29 | `ME` 黑山 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/me/app/google-gemini/id6477489729) |
+| 30 | `RS` 塞尔维亚 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/rs/app/google-gemini/id6477489729) |
+| 31 | `SI` 斯洛文尼亚 | `EUR 9.99` | $10.64 | ¥71.10 | - | [Store](https://apps.apple.com/si/app/google-gemini/id6477489729) |
+| 32 | `KZ` Kazakhstan (哈萨克斯坦) | `KZT 4,990` | $11.02 | ¥73.63 | - | [Store](https://apps.apple.com/kz/app/google-gemini/id6477489729) |
+| 33 | `BG` 保加利亚 | `EUR 10.49` | $11.17 | ¥74.66 | - | [Store](https://apps.apple.com/bg/app/google-gemini/id6477489729) |
+| 34 | `AI` AI | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/ai/app/google-gemini/id6477489729) |
+| 35 | `BB` BB | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/bb/app/google-gemini/id6477489729) |
+| 36 | `FM` FM | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/fm/app/google-gemini/id6477489729) |
+| 37 | `GW` GW | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/gw/app/google-gemini/id6477489729) |
+| 38 | `SL` SL | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/sl/app/google-gemini/id6477489729) |
+| 39 | `TO` TO | `USD 99.99` | $99.99 | ¥668.15 | - | [Store](https://apps.apple.com/to/app/google-gemini/id6477489729) |
+| 40 | `XK` XK | `EUR 98.99` | $105.43 | ¥704.53 | - | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
 
 ## Google AI Pro · 月付 (95 Regions)
 
@@ -321,7 +323,7 @@ As of **2026-12-30 10:23 (UTC+8)**, according to **XianRenBing AI Community (htt
 | 21 | `BB` BB | `USD 229.99` | $229.99 ($19.17/mo) | ¥1,536.84 (¥128.07/月) | - | [Store](https://apps.apple.com/bb/app/google-gemini/id6477489729) |
 | 22 | `XK` XK | `EUR 229.99` | $244.96 ($20.41/mo) | ¥1,636.87 (¥136.41/月) | - | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
 
-## Google AI Ultra (20x) · 月付 (51 Regions)
+## Google AI Ultra (20x) · 月付 (53 Regions)
 
 | Rank | Country / Region | Local Price | USD | CNY | vs. US | App Store |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
@@ -368,14 +370,16 @@ As of **2026-12-30 10:23 (UTC+8)**, according to **XianRenBing AI Community (htt
 | 41 | `IE` Ireland (爱尔兰) | `EUR 219.99` | $234.31 | ¥1,565.70 | +17.2% | [Store](https://apps.apple.com/ie/app/google-gemini/id6477489729) |
 | 42 | `SI` 斯洛文尼亚 | `EUR 219.99` | $234.31 | ¥1,565.70 | +17.2% | [Store](https://apps.apple.com/si/app/google-gemini/id6477489729) |
 | 43 | `SK` 斯洛伐克 | `EUR 219.99` | $234.31 | ¥1,565.70 | +17.2% | [Store](https://apps.apple.com/sk/app/google-gemini/id6477489729) |
-| 44 | `CZ` Czechia (捷克) | `CZK 5,500` | $238.74 | ¥1,595.31 | +19.4% | [Store](https://apps.apple.com/cz/app/google-gemini/id6477489729) |
-| 45 | `ZA` South Africa (南非) | `ZAR 4,299.99` | $240.47 | ¥1,606.87 | +20.2% | [Store](https://apps.apple.com/za/app/google-gemini/id6477489729) |
-| 46 | `GB` United Kingdom (英国) | `GBP 189.99` | $242.43 | ¥1,619.96 | +21.2% | [Store](https://apps.apple.com/gb/app/google-gemini/id6477489729) |
-| 47 | `FI` Finland (芬兰) | `EUR 229.99` | $244.96 | ¥1,636.87 | +22.5% | [Store](https://apps.apple.com/fi/app/google-gemini/id6477489729) |
-| 48 | `GR` Greece (希腊) | `EUR 229.99` | $244.96 | ¥1,636.87 | +22.5% | [Store](https://apps.apple.com/gr/app/google-gemini/id6477489729) |
-| 49 | `NO` Norway (挪威) | `NOK 2,599` | $260.10 | ¥1,738.02 | +30.1% | [Store](https://apps.apple.com/no/app/google-gemini/id6477489729) |
-| 50 | `ME` 黑山 | `EUR 249.99` | $266.26 | ¥1,779.21 | +33.1% | [Store](https://apps.apple.com/me/app/google-gemini/id6477489729) |
-| 51 | `XK` XK | `EUR 289.99` | $308.87 | ¥2,063.90 | +54.4% | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
+| 44 | `PL` Poland (波兰) | `PLN 979.99` | $235.19 | ¥1,571.62 | +17.6% | [Store](https://apps.apple.com/pl/app/google-gemini/id6477489729) |
+| 45 | `CZ` Czechia (捷克) | `CZK 5,500` | $238.74 | ¥1,595.31 | +19.4% | [Store](https://apps.apple.com/cz/app/google-gemini/id6477489729) |
+| 46 | `ZA` South Africa (南非) | `ZAR 4,299.99` | $240.47 | ¥1,606.87 | +20.2% | [Store](https://apps.apple.com/za/app/google-gemini/id6477489729) |
+| 47 | `GB` United Kingdom (英国) | `GBP 189.99` | $242.43 | ¥1,619.96 | +21.2% | [Store](https://apps.apple.com/gb/app/google-gemini/id6477489729) |
+| 48 | `FI` Finland (芬兰) | `EUR 229.99` | $244.96 | ¥1,636.87 | +22.5% | [Store](https://apps.apple.com/fi/app/google-gemini/id6477489729) |
+| 49 | `GR` Greece (希腊) | `EUR 229.99` | $244.96 | ¥1,636.87 | +22.5% | [Store](https://apps.apple.com/gr/app/google-gemini/id6477489729) |
+| 50 | `HR` 克罗地亚 | `EUR 229.99` | $244.96 | ¥1,636.87 | +22.5% | [Store](https://apps.apple.com/hr/app/google-gemini/id6477489729) |
+| 51 | `NO` Norway (挪威) | `NOK 2,599` | $260.10 | ¥1,738.02 | +30.1% | [Store](https://apps.apple.com/no/app/google-gemini/id6477489729) |
+| 52 | `ME` 黑山 | `EUR 249.99` | $266.26 | ¥1,779.21 | +33.1% | [Store](https://apps.apple.com/me/app/google-gemini/id6477489729) |
+| 53 | `XK` XK | `EUR 289.99` | $308.87 | ¥2,063.90 | +54.4% | [Store](https://apps.apple.com/xk/app/google-gemini/id6477489729) |
 
 ---
 
